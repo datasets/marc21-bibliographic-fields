@@ -1,7 +1,7 @@
 {
   "name": "marc21-bibliographic-fields",
   "title": "MARC 21 Bibliographic Fields",
-  "description": "Every field, subfield and indicator in MARC 21, the record format behind most library catalogues, from the Library of Congress field list (through Update 43, November 2026): 248 fields in use, 41 obsolete, 2,833 subfield definitions.",
+  "description": "Every field, subfield and indicator value in MARC 21, the record format behind most library catalogues, from the Library of Congress field list (through Update 43, November 2026): 248 current fields, 41 obsolete, 2,838 subfield definitions.",
   "status": "enriched",
   "version": "43.0.0",
   "keywords": [
@@ -19,7 +19,7 @@
   "licenses": [
     {
       "name": "US-PD",
-      "title": "Published by the Library of Congress (Network Development and MARC Standards Office) with no copyright notice; a work of the US federal government (17 U.S.C. 105)",
+      "title": "Work of the US federal government (Library of Congress), public domain in the United States. MARC 21 is maintained jointly with Library and Archives Canada, and printed editions note copyright outside the US; credit both.",
       "path": "https://www.loc.gov/marc/bibliographic/ecbdlist.html"
     }
   ],
@@ -152,7 +152,7 @@
           {
             "name": "code",
             "type": "string",
-            "description": "Subfield code, the character after $ (a-z, 0-9)."
+            "description": "Subfield code, the character after $ (a-z, 0-9), or a range such as a-z where the list defines a group of codes together (fields 880 and 886)."
           },
           {
             "name": "name",
@@ -229,7 +229,7 @@
           {
             "name": "obsolete",
             "type": "boolean",
-            "description": "true if the value is obsolete."
+            "description": "true if the value is obsolete, or sits under an indicator that is obsolete."
           },
           {
             "name": "sequence",
@@ -243,7 +243,7 @@
   "views": [
     {
       "name": "fields-by-block",
-      "title": "Codes and notes make up two in five MARC fields in use",
+      "title": "Codes and notes make up 43% of current MARC fields",
       "description": "Current MARC 21 bibliographic fields in each block of tags. Numbers and codes (0XX) have 56 and notes (5XX) 51 of the 248.",
       "resourceName": "blocks",
       "specType": "plot",

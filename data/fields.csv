@@ -98,9 +98,9 @@ tag,name,repeatable,status,block,block_name,subfields
 305,PHYSICAL DESCRIPTION FOR SOUND RECORDINGS (Pre-AACR 2),,obsolete,3XX,Physical description,9
 306,PLAYING TIME,false,current,3XX,Physical description,3
 307,"HOURS, ETC.",true,current,3XX,Physical description,4
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),,obsolete,3XX,Physical description,7
+308,PHYSICAL DESCRIPTION FOR FILMS,,obsolete,3XX,Physical description,7
 310,CURRENT PUBLICATION FREQUENCY,true,current,3XX,Physical description,7
-315,FREQUENCY (NR),,obsolete,3XX,Physical description,3
+315,FREQUENCY,false,obsolete,3XX,Physical description,3
 321,FORMER PUBLICATION FREQUENCY,true,current,3XX,Physical description,7
 334,MODE OF ISSUANCE,true,current,3XX,Physical description,7
 335,EXTENSION PLAN,true,current,3XX,Physical description,9
@@ -116,7 +116,7 @@ tag,name,repeatable,status,block,block_name,subfields
 346,VIDEO CHARACTERISTICS,true,current,3XX,Physical description,8
 347,DIGITAL FILE CHARACTERISTICS,true,current,3XX,Physical description,12
 348,NOTATED MUSIC CHARACTERISTICS,true,current,3XX,Physical description,11
-350,PRICE (NR),,obsolete,3XX,Physical description,3
+350,PRICE,false,obsolete,3XX,Physical description,3
 351,ORGANIZATION AND ARRANGEMENT OF MATERIALS,true,current,3XX,Physical description,6
 352,DIGITAL GRAPHIC REPRESENTATION,true,current,3XX,Physical description,11
 353,SUPPLEMENTARY CONTENT CHARACTERISTICS,true,current,3XX,Physical description,8
@@ -148,7 +148,7 @@ tag,name,repeatable,status,block,block_name,subfields
 500,GENERAL NOTE,true,current,5XX,Notes,9
 501,WITH NOTE,true,current,5XX,Notes,5
 502,DISSERTATION NOTE,true,current,5XX,Notes,9
-503,BIBLIOGRAPHIC HISTORY NOTE (R),,obsolete,5XX,Notes,2
+503,BIBLIOGRAPHIC HISTORY NOTE,true,obsolete,5XX,Notes,2
 504,"BIBLIOGRAPHY, ETC. NOTE",true,current,5XX,Notes,4
 505,FORMATTED CONTENTS NOTE,true,current,5XX,Notes,8
 506,RESTRICTIONS ON ACCESS NOTE,true,current,5XX,Notes,16
@@ -161,12 +161,12 @@ tag,name,repeatable,status,block,block_name,subfields
 514,DATA QUALITY NOTE,false,current,5XX,Notes,16
 515,NUMBERING PECULIARITIES NOTE,true,current,5XX,Notes,5
 516,TYPE OF COMPUTER FILE OR DATA NOTE,true,current,5XX,Notes,3
-517,CATEGORIES OF FILMS NOTE (ARCHIVAL),false,obsolete,5XX,Notes,3
+517,CATEGORIES OF FILMS NOTE,false,obsolete,5XX,Notes,3
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,true,current,5XX,Notes,11
 520,"SUMMARY, ETC.",true,current,5XX,Notes,10
 521,TARGET AUDIENCE NOTE,true,current,5XX,Notes,5
 522,GEOGRAPHIC COVERAGE NOTE,true,current,5XX,Notes,3
-523,TIME PERIOD OF CONTENT NOTE (NR),,obsolete,5XX,Notes,3
+523,TIME PERIOD OF CONTENT NOTE,false,obsolete,5XX,Notes,3
 524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,true,current,5XX,Notes,5
 525,SUPPLEMENT NOTE,true,current,5XX,Notes,4
 526,STUDY PROGRAM INFORMATION NOTE,true,current,5XX,Notes,10
@@ -177,7 +177,7 @@ tag,name,repeatable,status,block,block_name,subfields
 534,ORIGINAL VERSION NOTE,true,current,5XX,Notes,17
 535,LOCATION OF ORIGINALS/DUPLICATES NOTE,true,current,5XX,Notes,8
 536,FUNDING INFORMATION NOTE,true,current,5XX,Notes,10
-537,SOURCE OF DATA NOTE (NR),,obsolete,5XX,Notes,2
+537,SOURCE OF DATA NOTE,false,obsolete,5XX,Notes,2
 538,SYSTEM DETAILS NOTE,true,current,5XX,Notes,7
 540,TERMS GOVERNING USE AND REPRODUCTION NOTE,true,current,5XX,Notes,15
 541,IMMEDIATE SOURCE OF ACQUISITION NOTE,true,current,5XX,Notes,13
@@ -199,7 +199,7 @@ tag,name,repeatable,status,block,block_name,subfields
 570,EDITOR NOTE,true,obsolete,5XX,Notes,3
 580,LINKING ENTRY COMPLEXITY NOTE,true,current,5XX,Notes,5
 581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,true,current,5XX,Notes,5
-582,RELATED COMPUTER FILES NOTE (R),,obsolete,5XX,Notes,2
+582,RELATED COMPUTER FILES NOTE,true,obsolete,5XX,Notes,2
 583,ACTION NOTE,true,current,5XX,Notes,22
 584,ACCUMULATION AND FREQUENCY OF USE NOTE,true,current,5XX,Notes,6
 585,EXHIBITIONS NOTE,true,current,5XX,Notes,5
@@ -285,11 +285,11 @@ tag,name,repeatable,status,block,block_name,subfields
 876,ITEM INFORMATION--BASIC BIBLIOGRAPHIC UNIT,true,current,8XX,"Series added entries, holdings, locations",0
 877,ITEM INFORMATION--SUPPLEMENTARY MATERIAL,true,current,8XX,"Series added entries, holdings, locations",0
 878,ITEM INFORMATION--INDEXES,true,current,8XX,"Series added entries, holdings, locations",0
-880,ALTERNATE GRAPHIC REPRESENTATION,true,current,8XX,"Series added entries, holdings, locations",1
+880,ALTERNATE GRAPHIC REPRESENTATION,true,current,8XX,"Series added entries, holdings, locations",4
 881,MANIFESTATION STATEMENTS,true,current,8XX,"Series added entries, holdings, locations",17
 882,REPLACEMENT RECORD INFORMATION,false,current,8XX,"Series added entries, holdings, locations",5
 883,METADATA PROVENANCE,true,current,8XX,"Series added entries, holdings, locations",10
 884,DESCRIPTION CONVERSION INFORMATION,true,current,8XX,"Series added entries, holdings, locations",5
 885,MATCHING INFORMATION,true,current,8XX,"Series added entries, holdings, locations",11
-886,FOREIGN MARC INFORMATION FIELD,true,current,8XX,"Series added entries, holdings, locations",3
+886,FOREIGN MARC INFORMATION FIELD,true,current,8XX,"Series added entries, holdings, locations",5
 887,NON-MARC INFORMATION FIELD,true,current,8XX,"Series added entries, holdings, locations",2

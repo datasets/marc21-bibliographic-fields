@@ -94,8 +94,8 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 031,MUSICAL INCIPITS INFORMATION,b,Number of movement,false,false,2
 031,MUSICAL INCIPITS INFORMATION,c,Number of excerpt,false,false,3
 031,MUSICAL INCIPITS INFORMATION,d,Caption or heading,true,false,4
-031,MUSICAL INCIPITS INFORMATION,e,Role,,false,5
-031,MUSICAL INCIPITS INFORMATION,g,Clef,,false,6
+031,MUSICAL INCIPITS INFORMATION,e,Role,false,false,5
+031,MUSICAL INCIPITS INFORMATION,g,Clef,false,false,6
 031,MUSICAL INCIPITS INFORMATION,m,Voice/instrument,false,false,7
 031,MUSICAL INCIPITS INFORMATION,n,Key signature,false,false,8
 031,MUSICAL INCIPITS INFORMATION,o,Time signature,false,false,9
@@ -137,15 +137,15 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,m,Right ascension--eastern limit,false,false,11
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,n,Right ascension--western limit,false,false,12
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,p,Equinox,false,false,13
-034,CODED CARTOGRAPHIC MATHEMATICAL DATA,r,Distance from earth,,false,14
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,r,Distance from earth,false,false,14
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,s,G-ring latitude,true,false,15
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,t,G-ring longitude,true,false,16
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,x,Beginning date,false,false,17
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,y,Ending date,false,false,18
-034,CODED CARTOGRAPHIC MATHEMATICAL DATA,z,Name of extraterrestrial body,,false,19
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,z,Name of extraterrestrial body,false,false,19
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,0,Authority record control number or standard number,true,false,20
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,1,Real World Object URI,true,false,21
-034,CODED CARTOGRAPHIC MATHEMATICAL DATA,2,Source,,false,22
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,2,Source,false,false,22
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,3,Materials specified,false,false,23
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,6,Linkage,false,false,24
 034,CODED CARTOGRAPHIC MATHEMATICAL DATA,8,Field link and sequence number,true,false,25
@@ -185,7 +185,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 041,LANGUAGE CODE,e,Language code of librettos,true,false,6
 041,LANGUAGE CODE,f,Language code of table of contents,true,false,7
 041,LANGUAGE CODE,g,Language code of accompanying material other than librettos and transcripts,true,false,8
-041,LANGUAGE CODE,h,Language code of original and/or intermediate translations of text (R) [REDEFINED],,false,9
+041,LANGUAGE CODE,h,Language code of original and/or intermediate translations of text,true,false,9
 041,LANGUAGE CODE,h,Language code of original,true,false,10
 041,LANGUAGE CODE,i,Language code of intertitles,true,false,11
 041,LANGUAGE CODE,j,Language code of subtitles,true,false,12
@@ -609,7 +609,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",a,"Place of publication, distribution, etc.",true,false,1
 260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",b,"Name of publisher, distributor, etc.",true,false,2
 260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",c,"Date of publication, distribution, etc.",true,false,3
-260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",d,Plate or publisher's number for music (Pre-AACR 2) (NR) [LOCAL],,false,4
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",d,Plate or publisher's number for music (Pre-AACR 2),false,false,4
 260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",e,Place of manufacture,true,false,5
 260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",f,Manufacturer,true,false,6
 260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",g,Date of manufacture,true,false,7
@@ -698,13 +698,13 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 307,"HOURS, ETC.",b,Additional information,false,false,2
 307,"HOURS, ETC.",6,Linkage,false,false,3
 307,"HOURS, ETC.",8,Field link and sequence number,true,false,4
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),a,Number of reels,false,false,1
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),b,Footage,false,false,2
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),c,Sound characteristics,false,false,3
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),d,Color characteristics,false,false,4
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),e,Width,false,false,5
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),f,Presentation format,false,false,6
-308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),6,Linkage,false,false,7
+308,PHYSICAL DESCRIPTION FOR FILMS,a,Number of reels,false,false,1
+308,PHYSICAL DESCRIPTION FOR FILMS,b,Footage,false,false,2
+308,PHYSICAL DESCRIPTION FOR FILMS,c,Sound characteristics,false,false,3
+308,PHYSICAL DESCRIPTION FOR FILMS,d,Color characteristics,false,false,4
+308,PHYSICAL DESCRIPTION FOR FILMS,e,Width,false,false,5
+308,PHYSICAL DESCRIPTION FOR FILMS,f,Presentation format,false,false,6
+308,PHYSICAL DESCRIPTION FOR FILMS,6,Linkage,false,false,7
 310,CURRENT PUBLICATION FREQUENCY,a,Current publication frequency,false,false,1
 310,CURRENT PUBLICATION FREQUENCY,b,Date of current publication frequency,false,false,2
 310,CURRENT PUBLICATION FREQUENCY,0,Authority record control number or standard number,false,false,3
@@ -712,9 +712,9 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 310,CURRENT PUBLICATION FREQUENCY,2,Source,false,false,5
 310,CURRENT PUBLICATION FREQUENCY,6,Linkage,false,false,6
 310,CURRENT PUBLICATION FREQUENCY,8,Field link and sequence number,true,false,7
-315,FREQUENCY (NR),a,Frequency,true,false,1
-315,FREQUENCY (NR),b,Dates of frequency,true,false,2
-315,FREQUENCY (NR),6,Linkage,false,false,3
+315,FREQUENCY,a,Frequency,true,false,1
+315,FREQUENCY,b,Dates of frequency,true,false,2
+315,FREQUENCY,6,Linkage,false,false,3
 321,FORMER PUBLICATION FREQUENCY,a,Former publication frequency,false,false,1
 321,FORMER PUBLICATION FREQUENCY,b,Dates of former publication frequency,false,false,2
 321,FORMER PUBLICATION FREQUENCY,0,Authority record control number or standard number,false,false,3
@@ -893,9 +893,9 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 348,NOTATED MUSIC CHARACTERISTICS,6,Linkage,false,false,9
 348,NOTATED MUSIC CHARACTERISTICS,7,Data provenance,true,false,10
 348,NOTATED MUSIC CHARACTERISTICS,8,Field link and sequence number,true,false,11
-350,PRICE (NR),a,Price,true,false,1
-350,PRICE (NR),b,Form of issue,true,false,2
-350,PRICE (NR),6,Linkage,false,false,3
+350,PRICE,a,Price,true,false,1
+350,PRICE,b,Form of issue,true,false,2
+350,PRICE,6,Linkage,false,false,3
 351,ORGANIZATION AND ARRANGEMENT OF MATERIALS,a,Organization,true,false,1
 351,ORGANIZATION AND ARRANGEMENT OF MATERIALS,b,Arrangement,true,false,2
 351,ORGANIZATION AND ARRANGEMENT OF MATERIALS,c,Hierarchical level,false,false,3
@@ -1161,11 +1161,11 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,q,Fuller form of name,false,true,12
 400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,t,Title of a work,false,false,13
 400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,u,Affiliation,false,false,14
-400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,v,Volume number/sequential designation,,false,15
-400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,x,International Standard Serial Number,,false,16
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,v,Volume number/sequential designation,false,false,15
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,x,International Standard Serial Number,false,false,16
 400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,4,Relator code,true,false,17
 400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,6,Linkage,false,false,18
-400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,8,Field link and sequence number,,false,19
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,8,Field link and sequence number,true,false,19
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,a,Corporate name or jurisdiction name as entry element,false,false,1
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,b,Subordinate unit,true,false,2
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,c,Location of meeting,false,false,3
@@ -1179,7 +1179,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,p,Name of part/section of a work,true,false,11
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,t,Title of a work,false,false,12
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,u,Affiliation,false,false,13
-410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,v,Volume number/sequential designation,,false,14
+410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,v,Volume number/sequential designation,false,false,14
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,x,International Standard Serial Number,false,false,15
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,4,Relator code,true,false,16
 410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,6,Linkage,false,false,17
@@ -1198,7 +1198,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,q,Name of meeting following jurisdiction name entry element,false,false,12
 411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,t,Title of a work,false,false,13
 411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,u,Affiliation,false,false,14
-411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,v,Volume number/sequential designation,,false,15
+411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,v,Volume number/sequential designation,false,false,15
 411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,x,International Standard Serial Number,false,false,16
 411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,4,Relator code,true,false,17
 411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,6,Linkage,false,false,18
@@ -1206,7 +1206,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 440,SERIES STATEMENT/ADDED ENTRY--TITLE,a,Title,false,false,1
 440,SERIES STATEMENT/ADDED ENTRY--TITLE,n,Number of part/section of a work,true,false,2
 440,SERIES STATEMENT/ADDED ENTRY--TITLE,p,Name of part/section of a work,true,false,3
-440,SERIES STATEMENT/ADDED ENTRY--TITLE,v,Volume number/sequential designation,,false,4
+440,SERIES STATEMENT/ADDED ENTRY--TITLE,v,Volume number/sequential designation,false,false,4
 440,SERIES STATEMENT/ADDED ENTRY--TITLE,w,Bibliographic record control number,true,false,5
 440,SERIES STATEMENT/ADDED ENTRY--TITLE,x,International Standard Serial Number,false,false,6
 440,SERIES STATEMENT/ADDED ENTRY--TITLE,0,Authority record control number,true,false,7
@@ -1214,7 +1214,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 440,SERIES STATEMENT/ADDED ENTRY--TITLE,8,Field link and sequence number,true,false,9
 490,SERIES STATEMENT,a,Series statement,true,false,1
 490,SERIES STATEMENT,l,Library of Congress call number,false,false,2
-490,SERIES STATEMENT,v,Volume number/sequential designation,,false,3
+490,SERIES STATEMENT,v,Volume number/sequential designation,true,false,3
 490,SERIES STATEMENT,x,International Standard Serial Number,true,false,4
 490,SERIES STATEMENT,y,Incorrect ISSN,true,false,5
 490,SERIES STATEMENT,z,Canceled ISSN,true,false,6
@@ -1245,8 +1245,8 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 502,DISSERTATION NOTE,6,Linkage,false,false,7
 502,DISSERTATION NOTE,7,Data provenance,true,false,8
 502,DISSERTATION NOTE,8,Field link and sequence number,true,false,9
-503,BIBLIOGRAPHIC HISTORY NOTE (R),a,Bibliographic history note,false,false,1
-503,BIBLIOGRAPHIC HISTORY NOTE (R),6,Linkage,false,false,2
+503,BIBLIOGRAPHIC HISTORY NOTE,a,Bibliographic history note,false,false,1
+503,BIBLIOGRAPHIC HISTORY NOTE,6,Linkage,false,false,2
 504,"BIBLIOGRAPHY, ETC. NOTE",a,"Bibliography, etc. note",false,false,1
 504,"BIBLIOGRAPHY, ETC. NOTE",b,Number of references,false,false,2
 504,"BIBLIOGRAPHY, ETC. NOTE",6,Linkage,false,false,3
@@ -1327,9 +1327,9 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 516,TYPE OF COMPUTER FILE OR DATA NOTE,a,Type of computer file or data note,false,false,1
 516,TYPE OF COMPUTER FILE OR DATA NOTE,6,Linkage,false,false,2
 516,TYPE OF COMPUTER FILE OR DATA NOTE,8,Field link and sequence number,true,false,3
-517,CATEGORIES OF FILMS NOTE (ARCHIVAL),a,Different formats,false,false,1
-517,CATEGORIES OF FILMS NOTE (ARCHIVAL),b,Content descriptors,true,false,2
-517,CATEGORIES OF FILMS NOTE (ARCHIVAL),c,Additional animation techniques,true,false,3
+517,CATEGORIES OF FILMS NOTE,a,Different formats,false,false,1
+517,CATEGORIES OF FILMS NOTE,b,Content descriptors,true,false,2
+517,CATEGORIES OF FILMS NOTE,c,Additional animation techniques,true,false,3
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,a,Date/time and place of an event note,false,false,1
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,d,Date of event,true,false,2
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,o,Other event information,true,false,3
@@ -1359,9 +1359,9 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 522,GEOGRAPHIC COVERAGE NOTE,a,Geographic coverage note,false,false,1
 522,GEOGRAPHIC COVERAGE NOTE,6,Linkage,false,false,2
 522,GEOGRAPHIC COVERAGE NOTE,8,Field link and sequence number,true,false,3
-523,TIME PERIOD OF CONTENT NOTE (NR),a,Time period of content note,false,false,1
-523,TIME PERIOD OF CONTENT NOTE (NR),b,Dates of data collection note,false,false,2
-523,TIME PERIOD OF CONTENT NOTE (NR),6,Linkage,false,false,3
+523,TIME PERIOD OF CONTENT NOTE,a,Time period of content note,false,false,1
+523,TIME PERIOD OF CONTENT NOTE,b,Dates of data collection note,false,false,2
+523,TIME PERIOD OF CONTENT NOTE,6,Linkage,false,false,3
 524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,a,Preferred citation of described materials note,false,false,1
 524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,2,Source of schema used,false,false,2
 524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,3,Materials specified,false,false,3
@@ -1445,12 +1445,12 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 536,FUNDING INFORMATION NOTE,h,Work unit number,true,false,8
 536,FUNDING INFORMATION NOTE,6,Linkage,false,false,9
 536,FUNDING INFORMATION NOTE,8,Field link and sequence number,true,false,10
-537,SOURCE OF DATA NOTE (NR),a,Source of data note,false,false,1
-537,SOURCE OF DATA NOTE (NR),6,Linkage,false,false,2
+537,SOURCE OF DATA NOTE,a,Source of data note,false,false,1
+537,SOURCE OF DATA NOTE,6,Linkage,false,false,2
 538,SYSTEM DETAILS NOTE,a,System details note,false,false,1
 538,SYSTEM DETAILS NOTE,i,Display text,false,false,2
 538,SYSTEM DETAILS NOTE,u,Uniform Resource Identifier,true,false,3
-538,SYSTEM DETAILS NOTE,3,Materials specified,,false,4
+538,SYSTEM DETAILS NOTE,3,Materials specified,false,false,4
 538,SYSTEM DETAILS NOTE,5,Institution to which field applies,false,false,5
 538,SYSTEM DETAILS NOTE,6,Linkage,false,false,6
 538,SYSTEM DETAILS NOTE,8,Field link and sequence number,true,false,7
@@ -1620,8 +1620,8 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,3,Materials specified,false,false,3
 581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,6,Linkage,false,false,4
 581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,8,Field link and sequence number,true,false,5
-582,RELATED COMPUTER FILES NOTE (R),a,Related computer files note,false,false,1
-582,RELATED COMPUTER FILES NOTE (R),6,Linkage,false,false,2
+582,RELATED COMPUTER FILES NOTE,a,Related computer files note,false,false,1
+582,RELATED COMPUTER FILES NOTE,6,Linkage,false,false,2
 583,ACTION NOTE,a,Action,false,false,1
 583,ACTION NOTE,b,Action identification,true,false,2
 583,ACTION NOTE,c,Time/date of action,true,false,3
@@ -2568,7 +2568,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 800,SERIES ADDED ENTRY--PERSONAL NAME,k,Form subheading,true,false,10
 800,SERIES ADDED ENTRY--PERSONAL NAME,l,Language of a work,false,false,11
 800,SERIES ADDED ENTRY--PERSONAL NAME,m,Medium of performance for music,true,false,12
-800,SERIES ADDED ENTRY--PERSONAL NAME,n,Number of part/section of a work,,false,13
+800,SERIES ADDED ENTRY--PERSONAL NAME,n,Number of part/section of a work,true,false,13
 800,SERIES ADDED ENTRY--PERSONAL NAME,o,Arranged statement for music,false,false,14
 800,SERIES ADDED ENTRY--PERSONAL NAME,p,Name of part/section of a work,true,false,15
 800,SERIES ADDED ENTRY--PERSONAL NAME,q,Fuller form of name,false,false,16
@@ -2576,7 +2576,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 800,SERIES ADDED ENTRY--PERSONAL NAME,s,Version,true,false,18
 800,SERIES ADDED ENTRY--PERSONAL NAME,t,Title of a work,false,false,19
 800,SERIES ADDED ENTRY--PERSONAL NAME,u,Affiliation,false,false,20
-800,SERIES ADDED ENTRY--PERSONAL NAME,v,Volume/sequential designation,,false,21
+800,SERIES ADDED ENTRY--PERSONAL NAME,v,Volume/sequential designation,false,false,21
 800,SERIES ADDED ENTRY--PERSONAL NAME,w,Bibliographic record control number,true,false,22
 800,SERIES ADDED ENTRY--PERSONAL NAME,x,International Standard Serial Number,false,false,23
 800,SERIES ADDED ENTRY--PERSONAL NAME,y,Data provenance,true,false,24
@@ -2710,7 +2710,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 852,LOCATION,q,Piece physical condition,false,false,16
 852,LOCATION,s,Copyright article-fee code,true,false,17
 852,LOCATION,t,Copy number,false,false,18
-852,LOCATION,u,Uniform Resource Identifier,,false,19
+852,LOCATION,u,Uniform Resource Identifier,true,false,19
 852,LOCATION,x,Nonpublic note,true,false,20
 852,LOCATION,z,Public note,true,false,21
 852,LOCATION,2,Source of classification or shelving scheme,false,false,22
@@ -2779,6 +2779,9 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,7,Access status,false,false,23
 857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,8,Field link and sequence number,true,false,24
 880,ALTERNATE GRAPHIC REPRESENTATION,6,Linkage,false,false,1
+880,ALTERNATE GRAPHIC REPRESENTATION,a-z,Same as associated field,,false,2
+880,ALTERNATE GRAPHIC REPRESENTATION,0-5,Same as associated field,,false,3
+880,ALTERNATE GRAPHIC REPRESENTATION,7-9,Same as associated field,,false,4
 881,MANIFESTATION STATEMENTS,a,"Manifestation statement, high-level/general",true,false,1
 881,MANIFESTATION STATEMENTS,b,Manifestation identifier statement,true,false,2
 881,MANIFESTATION STATEMENTS,c,Manifestation title and responsibility statement,true,false,3
@@ -2790,7 +2793,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 881,MANIFESTATION STATEMENTS,i,Manifestation copyright statement,true,false,9
 881,MANIFESTATION STATEMENTS,j,Manifestation frequency statement,true,false,10
 881,MANIFESTATION STATEMENTS,k,Manifestation designation of sequence statement,true,false,11
-881,MANIFESTATION STATEMENTS,l,Manifestation series statement,,false,12
+881,MANIFESTATION STATEMENTS,l,Manifestation series statement,true,false,12
 881,MANIFESTATION STATEMENTS,m,Manifestation dissertation statement,true,false,13
 881,MANIFESTATION STATEMENTS,n,Manifestation regional encoding statement,true,false,14
 881,MANIFESTATION STATEMENTS,3,Materials specified,false,false,15
@@ -2830,5 +2833,7 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 886,FOREIGN MARC INFORMATION FIELD,a,Tag of the foreign MARC field,false,false,1
 886,FOREIGN MARC INFORMATION FIELD,b,Content of the foreign MARC field,false,false,2
 886,FOREIGN MARC INFORMATION FIELD,2,Source of data,false,false,3
+886,FOREIGN MARC INFORMATION FIELD,a-z,Foreign MARC subfield,true,false,4
+886,FOREIGN MARC INFORMATION FIELD,0-9,Foreign MARC subfield,true,false,5
 887,NON-MARC INFORMATION FIELD,a,Content of non-MARC field,false,false,1
 887,NON-MARC INFORMATION FIELD,2,Source of data,false,false,2

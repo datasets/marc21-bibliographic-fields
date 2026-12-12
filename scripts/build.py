@@ -7,11 +7,23 @@ BLOCKS = {"0": "Numbers and codes", "1": "Main entry", "2": "Titles, edition, im
           "8": "Series added entries, holdings, locations", "9": "Local"}
 
 text = html.unescape(re.sub(r"<[^>]+>", "", open("archive/ecbdlist.html", encoding="utf-8", errors="replace").read()))
-FIELD = re.compile(r"^(\d{3}) - (.+?)\s*(?:\((NR|R)\))?\s*(?:- )?(?:\[(OBSOLETE|LOCAL|US-LOCAL)\])?\s*$")
+TRAIL = re.compile(r"\s*(\[[A-Z][A-Za-z/ -]*\]|\((?:NR|R)\)|\((?:[A-Z]{2} ?)+\))\s*-?\s*$")
+
+def split_tail(text):
+    """Strip trailing markers ([OBSOLETE], (R), (NR), material codes such as (BK VM)) from a name."""
+    tokens = []
+    while (m := TRAIL.search(text)) and m.start() > 0:
+        tokens.append(m.group(1))
+        text = text[:m.start()].rstrip(" -")
+    rep = "true" if "(R)" in tokens else "false" if "(NR)" in tokens else ""
+    status = next((t.strip("[]") for t in tokens if t in ("[OBSOLETE]", "[LOCAL]", "[US-LOCAL]")), None)
+    return text.strip(), rep, status
+
+FIELD = re.compile(r"^(\d{3}) - (.+)$")
+SUB = re.compile(r"^\s+\$(\S|[a-z0-9]-[a-z0-9])(?: - | )(.+)$")
+IND = re.compile(r"^\s+(First|Second) - (.+)$")
+VAL = re.compile(r"^\s+(\S+) - (.+)$")
 STATUS = {None: "current", "OBSOLETE": "obsolete", "LOCAL": "local", "US-LOCAL": "US local"}
-SUB = re.compile(r"^\s+\$(\S) - (.+?)(?: \((NR|R)\))?\s*(?:\(([A-Z ]+)\))?\s*(\[OBSOLETE\])?\s*$")
-IND = re.compile(r"^\s+(First|Second) - (.+?)\s*(\[OBSOLETE\])?\s*$")
-VAL = re.compile(r"^\s+(\S+) - (.+?)\s*(\[OBSOLETE\])?\s*$")
 
 fields, subfields, indicators = [], [], []
 cur = section = ind = None
@@ -19,9 +31,9 @@ for line in text.splitlines():
     m = FIELD.match(line)
     if m:
         tag = m.group(1)
-        name = re.sub(r"\s*\((?:[A-Z]{2} ?)+\)\s*$", "", m.group(2).strip())  # drop format-of-material codes such as (VM)
-        cur = {"tag": tag, "name": name, "repeatable": {"R": "true", "NR": "false"}.get(m.group(3) or "", ""),
-               "status": STATUS[m.group(4)], "block": f"{tag[0]}XX", "block_name": BLOCKS[tag[0]]}
+        name, rep, status = split_tail(m.group(2))
+        cur = {"tag": tag, "name": name, "repeatable": rep, "status": STATUS[status],
+               "block": f"{tag[0]}XX", "block_name": BLOCKS[tag[0]]}
         fields.append(cur)
         section = ind = None
         continue
@@ -35,14 +47,16 @@ for line in text.splitlines():
     if s.startswith("Character Positions") or s.startswith("--"):
         section = None; continue
     if section == "sub" and (m := SUB.match(line)):
-        subfields.append({"tag": cur["tag"], "field_name": cur["name"], "code": m.group(1), "name": m.group(2).strip(),
-                          "repeatable": {"R": "true", "NR": "false"}.get(m.group(3) or "", ""),
-                          "obsolete": str(bool(m.group(5))).lower()})
+        name, rep, status = split_tail(m.group(2))
+        subfields.append({"tag": cur["tag"], "field_name": cur["name"], "code": m.group(1), "name": name,
+                          "repeatable": rep, "obsolete": str(status == "OBSOLETE").lower()})
     elif section == "ind" and (m := IND.match(line)):
-        ind = {"position": m.group(1).lower(), "meaning": m.group(2).strip()}
+        meaning, _, status = split_tail(m.group(2))
+        ind = {"position": m.group(1).lower(), "meaning": meaning, "obsolete": status == "OBSOLETE"}
     elif section == "ind" and ind and (m := VAL.match(line)):
         indicators.append({"tag": cur["tag"], "field_name": cur["name"], "position": ind["position"], "indicator_meaning": ind["meaning"],
-                           "value": m.group(1), "value_meaning": m.group(2).strip(), "obsolete": str(bool(m.group(3))).lower()})
+                           "value": m.group(1), "value_meaning": split_tail(m.group(2))[0],
+                           "obsolete": str(split_tail(m.group(2))[2] == "OBSOLETE" or ind["obsolete"]).lower()})  # a value under an obsolete indicator is obsolete too
 
 def write(name, rows):
     with open(f"data/{name}.csv", "w", encoding="utf-8", newline="") as f:
