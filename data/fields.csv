@@ -98,7 +98,7 @@ tag,name,repeatable,status,block,block_name,subfields
 305,PHYSICAL DESCRIPTION FOR SOUND RECORDINGS (Pre-AACR 2),,obsolete,3XX,Physical description,9
 306,PLAYING TIME,false,current,3XX,Physical description,3
 307,"HOURS, ETC.",true,current,3XX,Physical description,4
-308,PHYSICAL DESCRIPTION FOR FILMS,,obsolete,3XX,Physical description,7
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),,obsolete,3XX,Physical description,7
 310,CURRENT PUBLICATION FREQUENCY,true,current,3XX,Physical description,7
 315,FREQUENCY,false,obsolete,3XX,Physical description,3
 321,FORMER PUBLICATION FREQUENCY,true,current,3XX,Physical description,7
@@ -161,7 +161,7 @@ tag,name,repeatable,status,block,block_name,subfields
 514,DATA QUALITY NOTE,false,current,5XX,Notes,16
 515,NUMBERING PECULIARITIES NOTE,true,current,5XX,Notes,5
 516,TYPE OF COMPUTER FILE OR DATA NOTE,true,current,5XX,Notes,3
-517,CATEGORIES OF FILMS NOTE,false,obsolete,5XX,Notes,3
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),false,obsolete,5XX,Notes,3
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,true,current,5XX,Notes,11
 520,"SUMMARY, ETC.",true,current,5XX,Notes,10
 521,TARGET AUDIENCE NOTE,true,current,5XX,Notes,5

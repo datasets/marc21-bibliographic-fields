@@ -698,13 +698,13 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 307,"HOURS, ETC.",b,Additional information,false,false,2
 307,"HOURS, ETC.",6,Linkage,false,false,3
 307,"HOURS, ETC.",8,Field link and sequence number,true,false,4
-308,PHYSICAL DESCRIPTION FOR FILMS,a,Number of reels,false,false,1
-308,PHYSICAL DESCRIPTION FOR FILMS,b,Footage,false,false,2
-308,PHYSICAL DESCRIPTION FOR FILMS,c,Sound characteristics,false,false,3
-308,PHYSICAL DESCRIPTION FOR FILMS,d,Color characteristics,false,false,4
-308,PHYSICAL DESCRIPTION FOR FILMS,e,Width,false,false,5
-308,PHYSICAL DESCRIPTION FOR FILMS,f,Presentation format,false,false,6
-308,PHYSICAL DESCRIPTION FOR FILMS,6,Linkage,false,false,7
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),a,Number of reels,false,false,1
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),b,Footage,false,false,2
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),c,Sound characteristics,false,false,3
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),d,Color characteristics,false,false,4
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),e,Width,false,false,5
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),f,Presentation format,false,false,6
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),6,Linkage,false,false,7
 310,CURRENT PUBLICATION FREQUENCY,a,Current publication frequency,false,false,1
 310,CURRENT PUBLICATION FREQUENCY,b,Date of current publication frequency,false,false,2
 310,CURRENT PUBLICATION FREQUENCY,0,Authority record control number or standard number,false,false,3
@@ -1327,9 +1327,9 @@ tag,field_name,code,name,repeatable,obsolete,sequence
 516,TYPE OF COMPUTER FILE OR DATA NOTE,a,Type of computer file or data note,false,false,1
 516,TYPE OF COMPUTER FILE OR DATA NOTE,6,Linkage,false,false,2
 516,TYPE OF COMPUTER FILE OR DATA NOTE,8,Field link and sequence number,true,false,3
-517,CATEGORIES OF FILMS NOTE,a,Different formats,false,false,1
-517,CATEGORIES OF FILMS NOTE,b,Content descriptors,true,false,2
-517,CATEGORIES OF FILMS NOTE,c,Additional animation techniques,true,false,3
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),a,Different formats,false,false,1
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),b,Content descriptors,true,false,2
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),c,Additional animation techniques,true,false,3
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,a,Date/time and place of an event note,false,false,1
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,d,Date of event,true,false,2
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,o,Other event information,true,false,3

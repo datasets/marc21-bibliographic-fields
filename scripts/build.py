@@ -7,7 +7,7 @@ BLOCKS = {"0": "Numbers and codes", "1": "Main entry", "2": "Titles, edition, im
           "8": "Series added entries, holdings, locations", "9": "Local"}
 
 text = html.unescape(re.sub(r"<[^>]+>", "", open("archive/ecbdlist.html", encoding="utf-8", errors="replace").read()))
-TRAIL = re.compile(r"\s*(\[[A-Z][A-Za-z/ -]*\]|\((?:NR|R)\)|\((?:[A-Z]{2} ?)+\))\s*-?\s*$")
+TRAIL = re.compile(r"\s*(\[[A-Z][A-Za-z/ -]*\]|\((?:NR|R)\)|\((?:(?:AM|BK|CF|MP|MU|MX|SE|VM) ?)+\))\s*-?\s*$")  # format-of-material codes
 
 def split_tail(text):
     """Strip trailing markers ([OBSOLETE], (R), (NR), material codes such as (BK VM)) from a name."""

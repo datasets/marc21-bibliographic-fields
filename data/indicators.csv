@@ -28,11 +28,11 @@ tag,field_name,position,indicator_meaning,value,value_meaning,obsolete,sequence
 023,CLUSTER ISSN,first,Type of Cluster ISSN,0,ISSN-L,false,1
 023,CLUSTER ISSN,first,Type of Cluster ISSN,1,ISSN-H,false,2
 023,CLUSTER ISSN,second,Undefined,#,Undefined,false,3
-024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,0,International Standard Recording Code,false,1
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,0,International Standard Recording Code (ISRC),false,1
 024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,1,Universal Product Code (UPC),false,2
-024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,2,International Standard Music Number,false,3
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,2,International Standard Music Number (ISMN),false,3
 024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,3,International Article Number (EAN),false,4
-024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,4,Serial Item and Contribution Identifier,false,5
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,4,Serial Item and Contribution Identifier (SICI),false,5
 024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,7,Source specified in subfield $2,false,6
 024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,8,Unspecified type of standard number or code,false,7
 024,OTHER STANDARD IDENTIFIER,second,Difference indicator,#,No information provided,false,8
@@ -351,8 +351,8 @@ tag,field_name,position,indicator_meaning,value,value_meaning,obsolete,sequence
 307,"HOURS, ETC.",first,Display constant controller,#,Hours,false,1
 307,"HOURS, ETC.",first,Display constant controller,8,No display constant generated,false,2
 307,"HOURS, ETC.",second,Undefined,#,Undefined,false,3
-308,PHYSICAL DESCRIPTION FOR FILMS,first,Undefined,#,Undefined,false,1
-308,PHYSICAL DESCRIPTION FOR FILMS,second,Undefined,#,Undefined,false,2
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),first,Undefined,#,Undefined,false,1
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),second,Undefined,#,Undefined,false,2
 310,CURRENT PUBLICATION FREQUENCY,first,Undefined,#,Undefined,false,1
 310,CURRENT PUBLICATION FREQUENCY,second,Undefined,#,Undefined,false,2
 315,FREQUENCY,first,Undefined,#,Undefined,false,1
@@ -545,10 +545,10 @@ tag,field_name,position,indicator_meaning,value,value_meaning,obsolete,sequence
 516,TYPE OF COMPUTER FILE OR DATA NOTE,first,Display constant controller,#,Type of file,false,1
 516,TYPE OF COMPUTER FILE OR DATA NOTE,first,Display constant controller,8,No display constant generated,false,2
 516,TYPE OF COMPUTER FILE OR DATA NOTE,second,Undefined,#,Undefined,false,3
-517,CATEGORIES OF FILMS NOTE,first,Fiction specification,0,Nonfiction,false,1
-517,CATEGORIES OF FILMS NOTE,first,Fiction specification,1,Fiction,false,2
-517,CATEGORIES OF FILMS NOTE,first,Undefined,#,Undefined,false,3
-517,CATEGORIES OF FILMS NOTE,second,Undefined,#,Undefined,false,4
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),first,Fiction specification,0,Nonfiction,false,1
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),first,Fiction specification,1,Fiction,false,2
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),first,Undefined,#,Undefined,false,3
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),second,Undefined,#,Undefined,false,4
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,first,Undefined,#,Undefined,false,1
 518,DATE/TIME AND PLACE OF AN EVENT NOTE,second,Undefined,#,Undefined,false,2
 520,"SUMMARY, ETC.",first,Display constant controller,#,Summary,false,1
