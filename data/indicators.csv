@@ -1,0 +1,1048 @@
+tag,field_name,position,indicator_meaning,value,value_meaning,obsolete,sequence
+010,LIBRARY OF CONGRESS CONTROL NUMBER,first,Undefined,#,Undefined,false,1
+010,LIBRARY OF CONGRESS CONTROL NUMBER,second,Undefined,#,Undefined,false,2
+011,LINKING LIBRARY OF CONGRESS CONTROL NUMBER,first,Undefined,#,Undefined,false,1
+011,LINKING LIBRARY OF CONGRESS CONTROL NUMBER,second,Undefined,#,Undefined,false,2
+013,PATENT CONTROL INFORMATION,first,Undefined,#,Undefined,false,1
+013,PATENT CONTROL INFORMATION,second,Undefined,#,Undefined,false,2
+015,NATIONAL BIBLIOGRAPHY NUMBER,first,Undefined,#,Undefined,false,1
+015,NATIONAL BIBLIOGRAPHY NUMBER,second,Undefined,#,Undefined,false,2
+016,NATIONAL BIBLIOGRAPHIC AGENCY CONTROL NUMBER,first,National bibliographic agency,#,Library and Archives Canada,false,1
+016,NATIONAL BIBLIOGRAPHIC AGENCY CONTROL NUMBER,first,National bibliographic agency,7,Agency identified in subfield $2,false,2
+016,NATIONAL BIBLIOGRAPHIC AGENCY CONTROL NUMBER,second,Undefined,#,Undefined,false,3
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,first,Government jurisdiction (BK MP MU VM),0,United States,true,1
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,first,Government jurisdiction (BK MP MU VM),1,Canada [OBSOLETE] [CAN/MARC only],false,2
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,first,Government jurisdiction (BK MP MU VM),2,France [OBSOLETE] [CAN/MARC only],false,3
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,first,Undefined,#,Undefined,false,4
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,second,Undefined,#,Undefined,true,5
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,second,Display constant controller,#,Copyright or legal deposit number,false,6
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,second,Display constant controller,8,No display constant controller generated,false,7
+018,COPYRIGHT ARTICLE-FEE CODE,first,Undefined,#,Undefined,false,1
+018,COPYRIGHT ARTICLE-FEE CODE,second,Undefined,#,Undefined,false,2
+020,INTERNATIONAL STANDARD BOOK NUMBER,first,Undefined,#,Undefined,false,1
+020,INTERNATIONAL STANDARD BOOK NUMBER,second,Undefined,#,Undefined,false,2
+022,INTERNATIONAL STANDARD SERIAL NUMBER,first,Level of international interest,#,No level specified,false,1
+022,INTERNATIONAL STANDARD SERIAL NUMBER,first,Level of international interest,0,Serial of international interest,false,2
+022,INTERNATIONAL STANDARD SERIAL NUMBER,first,Level of international interest,1,Serial not of international interest,false,3
+022,INTERNATIONAL STANDARD SERIAL NUMBER,second,Undefined,#,Undefined,false,4
+023,CLUSTER ISSN,first,Type of Cluster ISSN,0,ISSN-L,false,1
+023,CLUSTER ISSN,first,Type of Cluster ISSN,1,ISSN-H,false,2
+023,CLUSTER ISSN,second,Undefined,#,Undefined,false,3
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,0,International Standard Recording Code (ISRC),false,1
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,1,Universal Product Code (UPC),false,2
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,2,International Standard Music Number (ISMN),false,3
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,3,International Article Number (EAN),false,4
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,4,Serial Item and Contribution Identifier (SICI),false,5
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,7,Source specified in subfield $2,false,6
+024,OTHER STANDARD IDENTIFIER,first,Type of standard number or code,8,Unspecified type of standard number or code,false,7
+024,OTHER STANDARD IDENTIFIER,second,Difference indicator,#,No information provided,false,8
+024,OTHER STANDARD IDENTIFIER,second,Difference indicator,0,No difference,false,9
+024,OTHER STANDARD IDENTIFIER,second,Difference indicator,1,Difference,false,10
+025,OVERSEAS ACQUISITION NUMBER,first,Undefined,#,Undefined,false,1
+025,OVERSEAS ACQUISITION NUMBER,second,Undefined,#,Undefined,false,2
+026,FINGERPRINT IDENTIFIER,first,Undefined,#,Undefined,false,1
+026,FINGERPRINT IDENTIFIER,second,Undefined,#,Undefined,false,2
+027,STANDARD TECHNICAL REPORT NUMBER,first,Undefined,#,Undefined,false,1
+027,STANDARD TECHNICAL REPORT NUMBER,second,Undefined,#,Undefined,false,2
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,first,Type of number,0,Issue number,false,1
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,first,Type of number,1,Matrix number,false,2
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,first,Type of number,2,Plate number,false,3
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,first,Type of number,3,Other music publisher number,false,4
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,first,Type of number,4,Video recording publisher number,false,5
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,first,Type of number,5,Other publisher number,false,6
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,first,Type of number,6,Distributor number,false,7
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,second,Note/added entry controller,0,"No note, no added entry",false,8
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,second,Note/added entry controller,1,"Note, added entry",false,9
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,second,Note/added entry controller,2,"Note, no added entry",false,10
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,second,Note/added entry controller,3,"No note, added entry",false,11
+030,CODEN DESIGNATION,first,Undefined,#,Undefined,false,1
+030,CODEN DESIGNATION,second,Undefined,#,Undefined,false,2
+031,MUSICAL INCIPITS INFORMATION,first,Undefined,#,Undefined,false,1
+031,MUSICAL INCIPITS INFORMATION,second,Undefined,#,Undefined,false,2
+032,POSTAL REGISTRATION NUMBER,first,Undefined,#,Undefined,false,1
+032,POSTAL REGISTRATION NUMBER,second,Undefined,#,Undefined,false,2
+033,DATE/TIME AND PLACE OF AN EVENT,first,Type of date in subfield $a,#,No date information,false,1
+033,DATE/TIME AND PLACE OF AN EVENT,first,Type of date in subfield $a,0,Single date,false,2
+033,DATE/TIME AND PLACE OF AN EVENT,first,Type of date in subfield $a,1,Multiple single dates,false,3
+033,DATE/TIME AND PLACE OF AN EVENT,first,Type of date in subfield $a,2,Range of dates,false,4
+033,DATE/TIME AND PLACE OF AN EVENT,second,Type of event,#,No information provided,false,5
+033,DATE/TIME AND PLACE OF AN EVENT,second,Type of event,0,Capture,false,6
+033,DATE/TIME AND PLACE OF AN EVENT,second,Type of event,1,Broadcast,false,7
+033,DATE/TIME AND PLACE OF AN EVENT,second,Type of event,2,Finding,false,8
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,first,Type of scale,0,Scale indeterminable/No scale recorded,false,1
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,first,Type of scale,1,Single scale,false,2
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,first,Type of scale,3,Range of scales,false,3
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,second,Type of ring,#,Not applicable,false,4
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,second,Type of ring,0,Outer ring,false,5
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,second,Type of ring,1,Exclusion ring,false,6
+035,SYSTEM CONTROL NUMBER,first,Undefined,#,Undefined,false,1
+035,SYSTEM CONTROL NUMBER,second,Undefined,#,Undefined,false,2
+036,ORIGINAL STUDY NUMBER FOR COMPUTER DATA FILES,first,Undefined,#,Undefined,false,1
+036,ORIGINAL STUDY NUMBER FOR COMPUTER DATA FILES,second,Undefined,#,Undefined,false,2
+037,SOURCE OF ACQUISITION,first,Source of acquisition sequence,#,Not applicable/No information provided/Earliest,false,1
+037,SOURCE OF ACQUISITION,first,Source of acquisition sequence,2,Intervening,false,2
+037,SOURCE OF ACQUISITION,first,Source of acquisition sequence,3,Current/Latest,false,3
+037,SOURCE OF ACQUISITION,second,Undefined,#,Undefined,false,4
+038,RECORD CONTENT LICENSOR,first,Undefined,#,Undefined,false,1
+038,RECORD CONTENT LICENSOR,second,Undefined,#,Undefined,false,2
+040,CATALOGING SOURCE,first,Undefined,#,Undefined,false,1
+040,CATALOGING SOURCE,second,Undefined,#,Undefined,false,2
+041,LANGUAGE CODE,first,Translation indication,#,No information provided,false,1
+041,LANGUAGE CODE,first,Translation indication,0,Item not a translation/does not include a translation,false,2
+041,LANGUAGE CODE,first,Translation indication,1,Item is or includes a translation,false,3
+041,LANGUAGE CODE,second,Source of code,#,MARC language code,false,4
+041,LANGUAGE CODE,second,Source of code,7,Source specified in subfield $2,false,5
+042,AUTHENTICATION CODE,first,Undefined,#,Undefined,false,1
+042,AUTHENTICATION CODE,second,Undefined,#,Undefined,false,2
+043,GEOGRAPHIC AREA CODE,first,Undefined,#,Undefined,false,1
+043,GEOGRAPHIC AREA CODE,second,Undefined,#,Undefined,false,2
+044,COUNTRY OF PUBLISHING/PRODUCING ENTITY CODE,first,Undefined,#,Undefined,false,1
+044,COUNTRY OF PUBLISHING/PRODUCING ENTITY CODE,second,Undefined,#,Undefined,false,2
+045,TIME PERIOD OF CONTENT,first,Type of time period in subfield $b or $c,#,Subfield $b or $c not present,false,1
+045,TIME PERIOD OF CONTENT,first,Type of time period in subfield $b or $c,0,Single date/time,false,2
+045,TIME PERIOD OF CONTENT,first,Type of time period in subfield $b or $c,1,Multiple single dates/times,false,3
+045,TIME PERIOD OF CONTENT,first,Type of time period in subfield $b or $c,2,Range of dates/times,false,4
+045,TIME PERIOD OF CONTENT,second,Undefined,#,Undefined,false,5
+046,SPECIAL CODED DATES,first,Type of entity,#,No information provided,false,1
+046,SPECIAL CODED DATES,first,Type of entity,1,Work,false,2
+046,SPECIAL CODED DATES,first,Type of entity,2,Expression,false,3
+046,SPECIAL CODED DATES,first,Type of entity,3,Manifestation,false,4
+046,SPECIAL CODED DATES,second,Undefined,#,Undefined,false,5
+047,FORM OF MUSICAL COMPOSITION CODE,first,Undefined,#,Undefined,false,1
+047,FORM OF MUSICAL COMPOSITION CODE,second,Source of code,#,MARC musical composition code,false,2
+047,FORM OF MUSICAL COMPOSITION CODE,second,Source of code,7,Source specified in subfield $2,false,3
+048,NUMBER OF MUSICAL INSTRUMENTS OR VOICES CODE,first,Undefined,#,Undefined,false,1
+048,NUMBER OF MUSICAL INSTRUMENTS OR VOICES CODE,second,Source of code,#,MARC code,false,2
+048,NUMBER OF MUSICAL INSTRUMENTS OR VOICES CODE,second,Source of code,7,Source specified in subfield $2,false,3
+050,LIBRARY OF CONGRESS CALL NUMBER,first,Existence in LC collection,#,No information provided,false,1
+050,LIBRARY OF CONGRESS CALL NUMBER,first,Existence in LC collection,0,Item is in LC,false,2
+050,LIBRARY OF CONGRESS CALL NUMBER,first,Existence in LC collection,1,Item is not in LC,false,3
+050,LIBRARY OF CONGRESS CALL NUMBER,second,Source of call number,#,No information provided,true,4
+050,LIBRARY OF CONGRESS CALL NUMBER,second,Source of call number,0,Assigned by LC,false,5
+050,LIBRARY OF CONGRESS CALL NUMBER,second,Source of call number,4,Assigned by agency other than LC,false,6
+050,LIBRARY OF CONGRESS CALL NUMBER,second,Series call number (SE),0,No series involved,false,7
+050,LIBRARY OF CONGRESS CALL NUMBER,second,Series call number (SE),1,Main series,false,8
+050,LIBRARY OF CONGRESS CALL NUMBER,second,Series call number (SE),2,Subseries,false,9
+050,LIBRARY OF CONGRESS CALL NUMBER,second,Series call number (SE),3,Sub-subseries,false,10
+051,"LIBRARY OF CONGRESS COPY, ISSUE, OFFPRINT STATEMENT",first,Undefined,#,Undefined,false,1
+051,"LIBRARY OF CONGRESS COPY, ISSUE, OFFPRINT STATEMENT",second,Undefined,#,Undefined,false,2
+051,"LIBRARY OF CONGRESS COPY, ISSUE, OFFPRINT STATEMENT",second,Series call number (SE),0,No series involved,false,3
+051,"LIBRARY OF CONGRESS COPY, ISSUE, OFFPRINT STATEMENT",second,Series call number (SE),1,Main series,false,4
+051,"LIBRARY OF CONGRESS COPY, ISSUE, OFFPRINT STATEMENT",second,Series call number (SE),2,Subseries,false,5
+051,"LIBRARY OF CONGRESS COPY, ISSUE, OFFPRINT STATEMENT",second,Series call number (SE),3,Sub-subseries,false,6
+052,GEOGRAPHIC CLASSIFICATION,first,Code source,#,Library of Congress Classification,false,1
+052,GEOGRAPHIC CLASSIFICATION,first,Code source,0,U.S. Dept. of Defense Classification,true,2
+052,GEOGRAPHIC CLASSIFICATION,first,Code source,1,U.S. Dept. of Defense Classification,false,3
+052,GEOGRAPHIC CLASSIFICATION,first,Code source,7,Source specified in subfield $2,false,4
+052,GEOGRAPHIC CLASSIFICATION,second,Undefined,#,Undefined,false,5
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,first,Existence in LAC collection,#,Information not provided,false,1
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,first,Existence in LAC collection,0,Work held by LAC,false,2
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,first,Existence in LAC collection,1,Work not held by LAC,false,3
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",0,LCC (or LCC-compatible) call number assigned by LAC,false,4
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",1,Complete LCC (or LCC-compatible) class number assigned by LAC,false,5
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",2,Incomplete LCC (or LCC-compatible) class number assigned by LAC,false,6
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",3,LCC (or LCC-compatible) call number assigned by a Canadian organization other than LAC,false,7
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",4,Complete LCC (or LCC-compatible) class number assigned by a Canadian organization other than LAC,false,8
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",5,Incomplete LCC (or LCC-compatible) class number assigned by a Canadian organization other than LAC,false,9
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",6,Other call number assigned by LAC,false,10
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",7,Other class number assigned by LAC,false,11
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",8,Other call number assigned by a Canadian organization other than LAC,false,12
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,second,"Type, completeness, source of call/class number",9,Other class number assigned by a Canadian organization other than LAC,false,13
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,first,Existence in NLM collection,#,No information provided,false,1
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,first,Existence in NLM collection,0,Item is in NLM,false,2
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,first,Existence in NLM collection,1,Item is not in NLM,false,3
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,second,Source of call number,#,No information provided,true,4
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,second,Source of call number,0,Assigned by NLM,false,5
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,second,Source of call number,4,Assigned by agency other than NLM,false,6
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,second,Series call number (SE),0,No series involved,false,7
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,second,Series call number (SE),1,Main series,false,8
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,second,Series call number (SE),2,Subseries,false,9
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,second,Series call number (SE),3,Sub-subseries,false,10
+061,NATIONAL LIBRARY OF MEDICINE COPY STATEMENT,first,Undefined,#,Undefined,false,1
+061,NATIONAL LIBRARY OF MEDICINE COPY STATEMENT,second,Undefined,#,Undefined,false,2
+061,NATIONAL LIBRARY OF MEDICINE COPY STATEMENT,second,Series call number (SE),0,No series involved,false,3
+061,NATIONAL LIBRARY OF MEDICINE COPY STATEMENT,second,Series call number (SE),1,Main series,false,4
+061,NATIONAL LIBRARY OF MEDICINE COPY STATEMENT,second,Series call number (SE),2,Subseries,false,5
+061,NATIONAL LIBRARY OF MEDICINE COPY STATEMENT,second,Series call number (SE),3,Sub-subseries,false,6
+066,CHARACTER SETS PRESENT,first,Undefined,#,Undefined,false,1
+066,CHARACTER SETS PRESENT,second,Undefined,#,Undefined,false,2
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,first,Existence in NAL collection,#,No information provided,false,1
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,first,Existence in NAL collection,0,Item is in NAL,false,2
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,first,Existence in NAL collection,1,Item is not in NAL,false,3
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,second,Undefined,#,Undefined,false,4
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,second,Series call number (SE),0,No series involved,false,5
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,second,Series call number (SE),1,Main series,false,6
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,second,Series call number (SE),2,Subseries,false,7
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,second,Series call number (SE),3,Sub-subseries,false,8
+071,NATIONAL AGRICULTURAL LIBRARY COPY STATEMENT,first,Undefined,#,Undefined,false,1
+071,NATIONAL AGRICULTURAL LIBRARY COPY STATEMENT,second,Undefined,#,Undefined,false,2
+071,NATIONAL AGRICULTURAL LIBRARY COPY STATEMENT,second,Series call number (SE),0,No series involved,false,3
+071,NATIONAL AGRICULTURAL LIBRARY COPY STATEMENT,second,Series call number (SE),1,Main series,false,4
+071,NATIONAL AGRICULTURAL LIBRARY COPY STATEMENT,second,Series call number (SE),2,Subseries,false,5
+071,NATIONAL AGRICULTURAL LIBRARY COPY STATEMENT,second,Series call number (SE),3,Sub-subseries,false,6
+072,SUBJECT CATEGORY CODE,first,Undefined,#,Undefined,false,1
+072,SUBJECT CATEGORY CODE,second,Code source,0,NAL subject category code list,false,2
+072,SUBJECT CATEGORY CODE,second,Code source,7,Code source specified in subfield $2,false,3
+074,GPO ITEM NUMBER,first,Undefined,#,Undefined,false,1
+074,GPO ITEM NUMBER,second,Undefined,#,Undefined,false,2
+080,UNIVERSAL DECIMAL CLASSIFICATION NUMBER,first,Type of edition,#,No information provided,false,1
+080,UNIVERSAL DECIMAL CLASSIFICATION NUMBER,first,Type of edition,0,Full,false,2
+080,UNIVERSAL DECIMAL CLASSIFICATION NUMBER,first,Type of edition,1,Abridged,false,3
+080,UNIVERSAL DECIMAL CLASSIFICATION NUMBER,second,Undefined,#,Undefined,false,4
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,#,No edition information recorded (BK CF MU VM SE),true,1
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,0,Full edition,false,2
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,1,Abridged edition,false,3
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,2,Abridged NST version (BK MU VM SE),true,4
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,7,Other edition specified in subfield $2,false,5
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,second,Source of classification number,#,No information provided,false,6
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,second,Source of classification number,0,Assigned by LC,false,7
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,second,Source of classification number,4,Assigned by agency other than LC,false,8
+083,ADDITIONAL DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,0,Full edition,false,1
+083,ADDITIONAL DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,1,Abridged edition,false,2
+083,ADDITIONAL DEWEY DECIMAL CLASSIFICATION NUMBER,first,Type of edition,7,Other edition specified in subfield $2,false,3
+083,ADDITIONAL DEWEY DECIMAL CLASSIFICATION NUMBER,second,Undefined,#,Undefined,false,4
+084,OTHER CLASSIFICATION NUMBER,first,Undefined,#,Undefined,false,1
+084,OTHER CLASSIFICATION NUMBER,second,Undefined,#,Undefined,false,2
+085,SYNTHESIZED CLASSIFICATION NUMBER COMPONENTS,first,Undefined,#,Undefined,false,1
+085,SYNTHESIZED CLASSIFICATION NUMBER COMPONENTS,second,Undefined,#,Undefined,false,2
+086,GOVERNMENT DOCUMENT CLASSIFICATION NUMBER,first,Number source,#,Source specified in subfield $2,false,1
+086,GOVERNMENT DOCUMENT CLASSIFICATION NUMBER,first,Number source,#,Undefined (BK MP MU VM SE),true,2
+086,GOVERNMENT DOCUMENT CLASSIFICATION NUMBER,first,Number source,0,Superintendent of Documents Classification System,false,3
+086,GOVERNMENT DOCUMENT CLASSIFICATION NUMBER,first,Number source,1,Government of Canada Publications: Outline of Classification,false,4
+086,GOVERNMENT DOCUMENT CLASSIFICATION NUMBER,second,Undefined,#,Undefined,false,5
+088,REPORT NUMBER,first,Undefined,#,Undefined,false,1
+088,REPORT NUMBER,second,Undefined,#,Undefined,false,2
+090,LOCAL CALL NUMBER,first,Undefined,#,Undefined,false,1
+090,LOCAL CALL NUMBER,second,Undefined,#,Undefined,false,2
+090,SHELF LOCATION,first,Undefined,#,Undefined,false,1
+090,SHELF LOCATION,second,Undefined,#,Undefined,false,2
+091,MICROFILM SHELF LOCATION,first,Undefined,#,Undefined,false,1
+091,MICROFILM SHELF LOCATION,second,Undefined,#,Undefined,false,2
+100,MAIN ENTRY--PERSONAL NAME,first,Type of personal name entry element,0,Forename,false,1
+100,MAIN ENTRY--PERSONAL NAME,first,Type of personal name entry element,1,Surname,false,2
+100,MAIN ENTRY--PERSONAL NAME,first,Type of personal name entry element,2,Multiple surname,true,3
+100,MAIN ENTRY--PERSONAL NAME,first,Type of personal name entry element,3,Family name,false,4
+100,MAIN ENTRY--PERSONAL NAME,second,Undefined,#,Undefined,false,5
+110,MAIN ENTRY--CORPORATE NAME,first,Type of corporate name entry element,0,Inverted name,false,1
+110,MAIN ENTRY--CORPORATE NAME,first,Type of corporate name entry element,1,Jurisdiction name,false,2
+110,MAIN ENTRY--CORPORATE NAME,first,Type of corporate name entry element,2,Name in direct order,false,3
+110,MAIN ENTRY--CORPORATE NAME,second,Undefined,#,Undefined,false,4
+111,MAIN ENTRY--MEETING NAME,first,Type of meeting name entry element,0,Inverted name,false,1
+111,MAIN ENTRY--MEETING NAME,first,Type of meeting name entry element,1,Jurisdiction name,false,2
+111,MAIN ENTRY--MEETING NAME,first,Type of meeting name entry element,2,Name in direct order,false,3
+111,MAIN ENTRY--MEETING NAME,second,Undefined,#,Undefined,false,4
+130,MAIN ENTRY--UNIFORM TITLE,first,Nonfiling characters,0-9,Number of nonfiling characters present,false,1
+130,MAIN ENTRY--UNIFORM TITLE,first,Nonfiling characters,#,Nonfiling characters not specified,true,2
+130,MAIN ENTRY--UNIFORM TITLE,second,Undefined,#,Undefined,false,3
+210,ABBREVIATED TITLE,first,Title added entry,0,No added entry,false,1
+210,ABBREVIATED TITLE,first,Title added entry,1,Added entry,false,2
+210,ABBREVIATED TITLE,second,Type,#,Abbreviated key title,false,3
+210,ABBREVIATED TITLE,second,Type,0,Other abbreviated title,false,4
+211,ACRONYM OR SHORTENED TITLE,first,Title added entry,0,No title added entry,false,1
+211,ACRONYM OR SHORTENED TITLE,first,Title added entry,1,Title added entry,false,2
+211,ACRONYM OR SHORTENED TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters present,false,3
+212,VARIANT ACCESS TITLE,first,Title added entry,0,No title added entry,false,1
+212,VARIANT ACCESS TITLE,first,Title added entry,1,Title added entry,false,2
+212,VARIANT ACCESS TITLE,second,Undefined,#,Undefined,false,3
+214,AUGMENTED TITLE,first,Title added entry,0,No title added entry,false,1
+214,AUGMENTED TITLE,first,Title added entry,1,Title added entry,false,2
+214,AUGMENTED TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters present,false,3
+222,KEY TITLE,first,Undefined,#,Undefined,false,1
+222,KEY TITLE,first,Specifies whether variant title and/or added entry is required (CF SE),0,No key title added entry; title proper same,false,2
+222,KEY TITLE,first,Specifies whether variant title and/or added entry is required (CF SE),1,Key title added entry; title proper different,false,3
+222,KEY TITLE,first,Specifies whether variant title and/or added entry is required (CF SE),2,Key title added entry; title proper same,false,4
+222,KEY TITLE,first,Specifies whether variant title and/or added entry is required (CF SE),3,No key title added entry; title proper different,false,5
+222,KEY TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters,false,6
+240,UNIFORM TITLE,first,Uniform title printed or displayed,0,Not printed or displayed,false,1
+240,UNIFORM TITLE,first,Uniform title printed or displayed,1,Printed or displayed,false,2
+240,UNIFORM TITLE,first,Uniform title printed or displayed,2,"Not printed on card, title added entry (MU)",true,3
+240,UNIFORM TITLE,first,Uniform title printed or displayed,3,"Printed on card, title added entry (MU)",true,4
+240,UNIFORM TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters,false,5
+241,ROMANIZED TITLE,first,Title added entry,0,No title added entry,false,1
+241,ROMANIZED TITLE,first,Title added entry,1,Title added entry,false,2
+241,ROMANIZED TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters,false,3
+242,TRANSLATION OF TITLE BY CATALOGING AGENCY,first,Title added entry,0,No added entry,false,1
+242,TRANSLATION OF TITLE BY CATALOGING AGENCY,first,Title added entry,1,Added entry,false,2
+242,TRANSLATION OF TITLE BY CATALOGING AGENCY,second,Nonfiling characters,0-9,Number of nonfiling characters,false,3
+243,COLLECTIVE UNIFORM TITLE,first,Uniform title printed or displayed,0,Not printed or displayed,false,1
+243,COLLECTIVE UNIFORM TITLE,first,Uniform title printed or displayed,1,Printed or displayed,false,2
+243,COLLECTIVE UNIFORM TITLE,first,Uniform title printed or displayed,2,"Not printed on card, title added entry (MU)",true,3
+243,COLLECTIVE UNIFORM TITLE,first,Uniform title printed or displayed,3,"Printed on card, title added entry (MU)",true,4
+243,COLLECTIVE UNIFORM TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters,false,5
+245,TITLE STATEMENT,first,Title added entry,0,No added entry,false,1
+245,TITLE STATEMENT,first,Title added entry,1,Added entry,false,2
+245,TITLE STATEMENT,second,Nonfiling characters,0-9,Number of nonfiling characters,false,3
+246,VARYING FORM OF TITLE,first,Note/added entry controller,0,"Note, no added entry",false,1
+246,VARYING FORM OF TITLE,first,Note/added entry controller,1,"Note, added entry",false,2
+246,VARYING FORM OF TITLE,first,Note/added entry controller,2,"No note, no title added entry",false,3
+246,VARYING FORM OF TITLE,first,Note/added entry controller,3,"No note, added entry",false,4
+246,VARYING FORM OF TITLE,second,Type of title,#,No type specified,false,5
+246,VARYING FORM OF TITLE,second,Type of title,0,Portion of title,false,6
+246,VARYING FORM OF TITLE,second,Type of title,1,Parallel title,false,7
+246,VARYING FORM OF TITLE,second,Type of title,2,Distinctive title,false,8
+246,VARYING FORM OF TITLE,second,Type of title,3,Other title,false,9
+246,VARYING FORM OF TITLE,second,Type of title,4,Cover title,false,10
+246,VARYING FORM OF TITLE,second,Type of title,5,Added title page title,false,11
+246,VARYING FORM OF TITLE,second,Type of title,6,Caption title,false,12
+246,VARYING FORM OF TITLE,second,Type of title,7,Running title,false,13
+246,VARYING FORM OF TITLE,second,Type of title,8,Spine title,false,14
+247,FORMER TITLE,first,Title added entry,0,No added entry,false,1
+247,FORMER TITLE,first,Title added entry,1,Added entry,false,2
+247,FORMER TITLE,second,Note controller,0,Display note,false,3
+247,FORMER TITLE,second,Note controller,1,Do not display note,false,4
+250,EDITION STATEMENT,first,Undefined,#,Undefined,false,1
+250,EDITION STATEMENT,second,Undefined,#,Undefined,false,2
+251,VERSION INFORMATION,first,Undefined,#,Undefined,false,1
+251,VERSION INFORMATION,second,Undefined,#,Undefined,false,2
+254,MUSICAL PRESENTATION STATEMENT,first,Undefined,#,Undefined,false,1
+254,MUSICAL PRESENTATION STATEMENT,second,Undefined,#,Undefined,false,2
+255,CARTOGRAPHIC MATHEMATICAL DATA,first,Undefined,#,Undefined,false,1
+255,CARTOGRAPHIC MATHEMATICAL DATA,second,Undefined,#,Undefined,false,2
+256,COMPUTER FILE CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+256,COMPUTER FILE CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+257,COUNTRY OF PRODUCING ENTITY,first,Undefined,#,Undefined,false,1
+257,COUNTRY OF PRODUCING ENTITY,second,Undefined,#,Undefined,false,2
+258,PHILATELIC ISSUE DATE,first,Undefined,#,Undefined,false,1
+258,PHILATELIC ISSUE DATE,second,Undefined,#,Undefined,false,2
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",first,Sequence of publishing statements,#,Not applicable/No information provided/Earliest available publisher,false,1
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",first,Sequence of publishing statements,2,Intervening publisher,false,2
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",first,Sequence of publishing statements,3,Current/latest publisher,false,3
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",second,Undefined,#,Undefined,false,4
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",first,Presence of publisher in imprint (BK MP MU SE),0,"Publisher, distributor, etc. is present",false,5
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",first,Presence of publisher in imprint (BK MP MU SE),1,"Publisher, distributor, etc. is not present",false,6
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",second,Added entry/publisher relationship (SE),0,"Publisher, distributor, etc. not same as issuing body in added entry",false,7
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",second,Added entry/publisher relationship (SE),1,"Publisher, distributor, etc. same as issuing body in added entry",false,8
+261,IMPRINT STATEMENT FOR FILMS (Pre-AACR 1 Revised),first,Undefined,#,Undefined,false,1
+261,IMPRINT STATEMENT FOR FILMS (Pre-AACR 1 Revised),second,Undefined,#,Undefined,false,2
+262,IMPRINT STATEMENT FOR SOUND RECORDINGS (Pre-AACR 2),first,Undefined,#,Undefined,false,1
+262,IMPRINT STATEMENT FOR SOUND RECORDINGS (Pre-AACR 2),second,Undefined,#,Undefined,false,2
+263,PROJECTED PUBLICATION DATE,first,Undefined,#,Undefined,false,1
+263,PROJECTED PUBLICATION DATE,second,Undefined,#,Undefined,false,2
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",first,Sequence of statements,#,Not applicable/No information provided/Earliest,false,1
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",first,Sequence of statements,2,Intervening,false,2
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",first,Sequence of statements,3,Current/latest,false,3
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",second,Function of entity,0,Production,false,4
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",second,Function of entity,1,Publication,false,5
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",second,Function of entity,2,Distribution,false,6
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",second,Function of entity,3,Manufacture,false,7
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",second,Function of entity,4,Copyright notice date,false,8
+265,SOURCE FOR ACQUISITION/SUBSCRIPTION ADDRESS,first,Undefined,#,Undefined,false,1
+265,SOURCE FOR ACQUISITION/SUBSCRIPTION ADDRESS,second,Undefined,#,Undefined,false,2
+270,ADDRESS,first,Level,#,No level specified,false,1
+270,ADDRESS,first,Level,1,Primary,false,2
+270,ADDRESS,first,Level,2,Secondary,false,3
+270,ADDRESS,second,Type of address,#,No type specified,false,4
+270,ADDRESS,second,Type of address,0,Mailing,false,5
+270,ADDRESS,second,Type of address,7,Type specified in subfield $i,false,6
+300,PHYSICAL DESCRIPTION,first,Undefined,#,Undefined,false,1
+300,PHYSICAL DESCRIPTION,second,Undefined,#,Undefined,false,2
+301,PHYSICAL DESCRIPTION FOR FILMS (PRE-AACR 2),first,Undefined,#,Undefined,false,1
+301,PHYSICAL DESCRIPTION FOR FILMS (PRE-AACR 2),second,Undefined,#,Undefined,false,2
+302,PAGE OR ITEM COUNT,first,Undefined,#,Undefined,false,1
+302,PAGE OR ITEM COUNT,second,Undefined,#,Undefined,false,2
+303,UNIT COUNT,first,Undefined,#,Undefined,false,1
+303,UNIT COUNT,second,Undefined,#,Undefined,false,2
+304,LINEAR FOOTAGE,first,Undefined,#,Undefined,false,1
+304,LINEAR FOOTAGE,second,Undefined,#,Undefined,false,2
+305,PHYSICAL DESCRIPTION FOR SOUND RECORDINGS (Pre-AACR 2),first,Undefined,#,Undefined,false,1
+305,PHYSICAL DESCRIPTION FOR SOUND RECORDINGS (Pre-AACR 2),second,Undefined,#,Undefined,false,2
+306,PLAYING TIME,first,Undefined,#,Undefined,false,1
+306,PLAYING TIME,second,Undefined,#,Undefined,false,2
+307,"HOURS, ETC.",first,Display constant controller,#,Hours,false,1
+307,"HOURS, ETC.",first,Display constant controller,8,No display constant generated,false,2
+307,"HOURS, ETC.",second,Undefined,#,Undefined,false,3
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),first,Undefined,#,Undefined,false,1
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),second,Undefined,#,Undefined,false,2
+310,CURRENT PUBLICATION FREQUENCY,first,Undefined,#,Undefined,false,1
+310,CURRENT PUBLICATION FREQUENCY,second,Undefined,#,Undefined,false,2
+315,FREQUENCY (NR),first,Undefined,#,Undefined,false,1
+315,FREQUENCY (NR),second,Undefined,#,Undefined,false,2
+321,FORMER PUBLICATION FREQUENCY,first,Undefined,#,Undefined,false,1
+321,FORMER PUBLICATION FREQUENCY,second,Undefined,#,Undefined,false,2
+334,MODE OF ISSUANCE,first,Undefined,#,Undefined,false,1
+334,MODE OF ISSUANCE,second,Undefined,#,Undefined,false,2
+335,EXTENSION PLAN,first,Undefined,#,Undefined,false,1
+335,EXTENSION PLAN,second,Undefined,#,Undefined,false,2
+336,CONTENT TYPE,first,Undefined,#,Undefined,false,1
+336,CONTENT TYPE,second,Undefined,#,Undefined,false,2
+337,MEDIA TYPE,first,Undefined,#,Undefined,false,1
+337,MEDIA TYPE,second,Undefined,#,Undefined,false,2
+338,CARRIER TYPE,first,Undefined,#,Undefined,false,1
+338,CARRIER TYPE,second,Undefined,#,Undefined,false,2
+340,PHYSICAL MEDIUM,first,Undefined,#,Undefined,false,1
+340,PHYSICAL MEDIUM,second,Undefined,#,Undefined,false,2
+341,ACCESSIBILITY CONTENT,first,Application,#,No information provided,false,1
+341,ACCESSIBILITY CONTENT,first,Application,0,Accessibility information related to primary content,false,2
+341,ACCESSIBILITY CONTENT,first,Application,1,Accessibility information related to secondary content,false,3
+341,ACCESSIBILITY CONTENT,second,Presence of accessibility features/hazards,#,No information provided,false,4
+341,ACCESSIBILITY CONTENT,second,Presence of accessibility features/hazards,1,Accessibility features present,false,5
+341,ACCESSIBILITY CONTENT,second,Presence of accessibility features/hazards,2,No accessibility features present,false,6
+341,ACCESSIBILITY CONTENT,second,Presence of accessibility features/hazards,3,Sensory hazards present,false,7
+342,GEOSPATIAL REFERENCE DATA,first,Geospatial reference dimension,0,Horizontal coordinate system,false,1
+342,GEOSPATIAL REFERENCE DATA,first,Geospatial reference dimension,1,Vertical coordinate system,false,2
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,0,Geographic,false,3
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,1,Map projection,false,4
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,2,Grid coordinate system,false,5
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,3,Local planar,false,6
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,4,Local,false,7
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,5,Geodetic model,false,8
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,6,Altitude,false,9
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,7,Method specified in $2,false,10
+342,GEOSPATIAL REFERENCE DATA,second,Geospatial reference method,8,Depth,false,11
+343,PLANAR COORDINATE DATA,first,Undefined,#,Undefined,false,1
+343,PLANAR COORDINATE DATA,second,Undefined,#,Undefined,false,2
+344,SOUND CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+344,SOUND CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+345,MOVING IMAGE CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+345,MOVING IMAGE CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+346,VIDEO CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+346,VIDEO CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+347,DIGITAL FILE CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+347,DIGITAL FILE CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+348,NOTATED MUSIC CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+348,NOTATED MUSIC CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+350,PRICE (NR),first,Undefined,#,Undefined,false,1
+350,PRICE (NR),second,Undefined,#,Undefined,false,2
+351,ORGANIZATION AND ARRANGEMENT OF MATERIALS,first,Undefined,#,Undefined,false,1
+351,ORGANIZATION AND ARRANGEMENT OF MATERIALS,second,Undefined,#,Undefined,false,2
+352,DIGITAL GRAPHIC REPRESENTATION,first,Undefined,#,Undefined,false,1
+352,DIGITAL GRAPHIC REPRESENTATION,second,Undefined,#,Undefined,false,2
+353,SUPPLEMENTARY CONTENT CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+353,SUPPLEMENTARY CONTENT CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+355,SECURITY CLASSIFICATION CONTROL,first,Controlled element,0,Document,false,1
+355,SECURITY CLASSIFICATION CONTROL,first,Controlled element,1,Title,false,2
+355,SECURITY CLASSIFICATION CONTROL,first,Controlled element,2,Abstract,false,3
+355,SECURITY CLASSIFICATION CONTROL,first,Controlled element,3,Contents note,false,4
+355,SECURITY CLASSIFICATION CONTROL,first,Controlled element,4,Author,false,5
+355,SECURITY CLASSIFICATION CONTROL,first,Controlled element,5,Record,false,6
+355,SECURITY CLASSIFICATION CONTROL,first,Controlled element,8,Other element,false,7
+355,SECURITY CLASSIFICATION CONTROL,second,Undefined,#,Undefined,false,8
+357,ORIGINATOR DISSEMINATION CONTROL,first,Undefined,#,Undefined,false,1
+357,ORIGINATOR DISSEMINATION CONTROL,second,Undefined,#,Undefined,false,2
+358,NOTATED MOVEMENT CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+358,NOTATED MOVEMENT CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+359,RENTAL PRICE,first,Undefined,#,Undefined,false,1
+359,RENTAL PRICE,second,Undefined,#,Undefined,false,2
+361,STRUCTURED OWNERSHIP AND CUSTODIAL HISTORY,first,Privacy,#,No information provided,false,1
+361,STRUCTURED OWNERSHIP AND CUSTODIAL HISTORY,first,Privacy,0,Private,false,2
+361,STRUCTURED OWNERSHIP AND CUSTODIAL HISTORY,first,Privacy,1,Not private,false,3
+361,STRUCTURED OWNERSHIP AND CUSTODIAL HISTORY,second,Undefined,#,Undefined,false,4
+362,DATES OF PUBLICATION AND/OR SEQUENTIAL DESIGNATION,first,Format of date,0,Formatted style,false,1
+362,DATES OF PUBLICATION AND/OR SEQUENTIAL DESIGNATION,first,Format of date,1,Unformatted note,false,2
+362,DATES OF PUBLICATION AND/OR SEQUENTIAL DESIGNATION,second,Undefined,#,Undefined,false,3
+363,NORMALIZED DATE AND SEQUENTIAL DESIGNATION,first,Start/End designator,#,No information provided,false,1
+363,NORMALIZED DATE AND SEQUENTIAL DESIGNATION,first,Start/End designator,0,Starting information,false,2
+363,NORMALIZED DATE AND SEQUENTIAL DESIGNATION,first,Start/End designator,1,Ending information,false,3
+363,NORMALIZED DATE AND SEQUENTIAL DESIGNATION,second,State of issuance,#,Not specified,false,4
+363,NORMALIZED DATE AND SEQUENTIAL DESIGNATION,second,State of issuance,0,Closed,false,5
+363,NORMALIZED DATE AND SEQUENTIAL DESIGNATION,second,State of issuance,1,Open,false,6
+365,TRADE PRICE,first,Undefined,#,Undefined,false,1
+365,TRADE PRICE,second,Undefined,#,Undefined,false,2
+366,TRADE AVAILABILITY INFORMATION,first,Undefined,#,Undefined,false,1
+366,TRADE AVAILABILITY INFORMATION,second,Undefined,#,Undefined,false,2
+370,ASSOCIATED PLACE,first,Undefined,#,Undefined,false,1
+370,ASSOCIATED PLACE,second,Undefined,#,Undefined,false,2
+377,ASSOCIATED LANGUAGE,first,Undefined,#,Undefined,false,1
+377,ASSOCIATED LANGUAGE,second,Source of code,#,MARC language code,false,2
+377,ASSOCIATED LANGUAGE,second,Source of code,7,Source specified in subfield $2,false,3
+380,FORM OF WORK,first,Undefined,#,Undefined,false,1
+380,FORM OF WORK,second,Undefined,#,Undefined,false,2
+381,OTHER DISTINGUISHING CHARACTERISTICS OF WORK OR EXPRESSION,first,Undefined,#,Undefined,false,1
+381,OTHER DISTINGUISHING CHARACTERISTICS OF WORK OR EXPRESSION,second,Undefined,#,Undefined,false,2
+382,MEDIUM OF PERFORMANCE,first,Display constant controller,#,No information provided,false,1
+382,MEDIUM OF PERFORMANCE,first,Display constant controller,0,Medium of performance,false,2
+382,MEDIUM OF PERFORMANCE,first,Display constant controller,1,Partial medium of performance,false,3
+382,MEDIUM OF PERFORMANCE,first,Display constant controller,2,Medium of performance of musical content of representative expression,false,4
+382,MEDIUM OF PERFORMANCE,first,Display constant controller,3,Partial medium of performance of musical content of representative expression,false,5
+382,MEDIUM OF PERFORMANCE,second,Access control,#,No information provided,false,6
+382,MEDIUM OF PERFORMANCE,second,Access control,0,Not intended for access,false,7
+382,MEDIUM OF PERFORMANCE,second,Access control,1,Intended for access,false,8
+383,NUMERIC DESIGNATION OF MUSICAL WORK OR EXPRESSION,first,Type of entity,#,No information provided,false,1
+383,NUMERIC DESIGNATION OF MUSICAL WORK OR EXPRESSION,first,Type of entity,0,Work,false,2
+383,NUMERIC DESIGNATION OF MUSICAL WORK OR EXPRESSION,first,Type of entity,1,Expression,false,3
+383,NUMERIC DESIGNATION OF MUSICAL WORK OR EXPRESSION,second,Undefined,#,Undefined,false,4
+384,KEY,first,Key type,#,Relationship to original unknown,false,1
+384,KEY,first,Key type,0,Original key,false,2
+384,KEY,first,Key type,1,Transposed key,false,3
+384,KEY,first,Key type,2,Key of representative expression,false,4
+384,KEY,second,Undefined,#,Undefined,false,5
+385,AUDIENCE CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+385,AUDIENCE CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+386,CREATOR/CONTRIBUTOR CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+386,CREATOR/CONTRIBUTOR CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+387,REPRESENTATIVE EXPRESSION CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+387,REPRESENTATIVE EXPRESSION CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+388,TIME PERIOD OF CREATION,first,Type of time period,#,No information provided,false,1
+388,TIME PERIOD OF CREATION,first,Type of time period,1,Creation of work,false,2
+388,TIME PERIOD OF CREATION,first,Type of time period,2,Creation of aggregate work,false,3
+388,TIME PERIOD OF CREATION,second,Undefined,#,Undefined,false,4
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,0,Forename,false,1
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,1,Surname,false,2
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,2,Multiple surname,true,3
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,3,Family name,false,4
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,second,Pronoun represents main entry,0,Main entry not represented by pronoun,false,5
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,second,Pronoun represents main entry,1,Main entry represented by pronoun,false,6
+410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,0,Inverted name,false,1
+410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,1,Jurisdiction name,false,2
+410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,2,Name in direct order,false,3
+410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,second,Pronoun represents main entry,0,Main entry not represented by pronoun,false,4
+410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,second,Pronoun represents main entry,1,Main entry represented by pronoun,false,5
+411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,0,Inverted name,false,1
+411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,1,Jurisdiction name,false,2
+411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,2,Name in direct order,false,3
+411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,second,Pronoun represents main entry,0,Main entry not represented by pronoun,false,4
+411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,second,Pronoun represents main entry,1,Main entry represented by pronoun,false,5
+440,SERIES STATEMENT/ADDED ENTRY--TITLE,first,Undefined,#,Undefined,false,1
+440,SERIES STATEMENT/ADDED ENTRY--TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters,false,2
+490,SERIES STATEMENT,first,Series tracing policy,0,Series not traced,false,1
+490,SERIES STATEMENT,first,Series tracing policy,1,Series traced [REDEFINED],false,2
+490,SERIES STATEMENT,first,Series tracing policy,1,Series traced differently,false,3
+490,SERIES STATEMENT,second,Undefined,#,Undefined,false,4
+500,GENERAL NOTE,first,Undefined,#,Undefined,false,1
+500,GENERAL NOTE,second,Undefined,#,Undefined,false,2
+501,WITH NOTE,first,Undefined,#,Undefined,false,1
+501,WITH NOTE,second,Undefined,#,Undefined,false,2
+502,DISSERTATION NOTE,first,Undefined,#,Undefined,false,1
+502,DISSERTATION NOTE,second,Undefined,#,Undefined,false,2
+503,BIBLIOGRAPHIC HISTORY NOTE (R),first,Undefined,#,Undefined,false,1
+503,BIBLIOGRAPHIC HISTORY NOTE (R),second,Undefined,#,Undefined,false,2
+504,"BIBLIOGRAPHY, ETC. NOTE",first,Undefined,#,Undefined,false,1
+504,"BIBLIOGRAPHY, ETC. NOTE",second,Undefined,#,Undefined,false,2
+505,FORMATTED CONTENTS NOTE,first,Display constant controller,0,Contents,false,1
+505,FORMATTED CONTENTS NOTE,first,Display constant controller,1,Incomplete contents,false,2
+505,FORMATTED CONTENTS NOTE,first,Display constant controller,2,Partial contents,false,3
+505,FORMATTED CONTENTS NOTE,first,Display constant controller,8,No display constant generated,false,4
+505,FORMATTED CONTENTS NOTE,second,Level of content designation,#,Basic,false,5
+505,FORMATTED CONTENTS NOTE,second,Level of content designation,0,Enhanced,false,6
+506,RESTRICTIONS ON ACCESS NOTE,first,Restriction,#,No information provided,false,1
+506,RESTRICTIONS ON ACCESS NOTE,first,Restriction,0,No restrictions,false,2
+506,RESTRICTIONS ON ACCESS NOTE,first,Restriction,1,Restrictions apply,false,3
+506,RESTRICTIONS ON ACCESS NOTE,second,Undefined,#,Undefined,false,4
+507,SCALE NOTE FOR VISUAL MATERIALS,first,Undefined,#,Undefined,false,1
+507,SCALE NOTE FOR VISUAL MATERIALS,second,Undefined,#,Undefined,false,2
+508,CREATION/PRODUCTION CREDITS NOTE,first,Undefined,#,Undefined,false,1
+508,CREATION/PRODUCTION CREDITS NOTE,second,Undefined,#,Undefined,false,2
+510,CITATION/REFERENCES NOTE,first,Coverage/location in source,0,Coverage unknown,false,1
+510,CITATION/REFERENCES NOTE,first,Coverage/location in source,1,Coverage complete,false,2
+510,CITATION/REFERENCES NOTE,first,Coverage/location in source,2,Coverage is selective,false,3
+510,CITATION/REFERENCES NOTE,first,Coverage/location in source,3,Location in source not given,false,4
+510,CITATION/REFERENCES NOTE,first,Coverage/location in source,4,Location in source given,false,5
+510,CITATION/REFERENCES NOTE,second,Undefined,#,Undefined,false,6
+511,PARTICIPANT OR PERFORMER NOTE,first,Display constant controller,#,No information provided (VM MU),true,1
+511,PARTICIPANT OR PERFORMER NOTE,first,Display constant controller,0,No display constant generated,false,2
+511,PARTICIPANT OR PERFORMER NOTE,first,Display constant controller,1,Cast,false,3
+511,PARTICIPANT OR PERFORMER NOTE,first,Display constant controller,2,Presenter (VM MU),true,4
+511,PARTICIPANT OR PERFORMER NOTE,first,Display constant controller,3,Narrator (VM MU),true,5
+511,PARTICIPANT OR PERFORMER NOTE,second,Undefined,#,Undefined,false,6
+512,EARLIER OR LATER VOLUMES SEPARATELY CATALOGED NOTE,first,Undefined,#,Undefined,false,1
+512,EARLIER OR LATER VOLUMES SEPARATELY CATALOGED NOTE,second,Undefined,#,Undefined,false,2
+513,TYPE OF REPORT AND PERIOD COVERED NOTE,first,Undefined,#,Undefined,false,1
+513,TYPE OF REPORT AND PERIOD COVERED NOTE,second,Undefined,#,Undefined,false,2
+514,DATA QUALITY NOTE,first,Undefined,#,Undefined,false,1
+514,DATA QUALITY NOTE,second,Undefined,#,Undefined,false,2
+515,NUMBERING PECULIARITIES NOTE,first,Undefined,#,Undefined,false,1
+515,NUMBERING PECULIARITIES NOTE,second,Undefined,#,Undefined,false,2
+516,TYPE OF COMPUTER FILE OR DATA NOTE,first,Display constant controller,#,Type of file,false,1
+516,TYPE OF COMPUTER FILE OR DATA NOTE,first,Display constant controller,8,No display constant generated,false,2
+516,TYPE OF COMPUTER FILE OR DATA NOTE,second,Undefined,#,Undefined,false,3
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),first,Fiction specification,0,Nonfiction,false,1
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),first,Fiction specification,1,Fiction,false,2
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),first,Undefined,#,Undefined,false,3
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),second,Undefined,#,Undefined,false,4
+518,DATE/TIME AND PLACE OF AN EVENT NOTE,first,Undefined,#,Undefined,false,1
+518,DATE/TIME AND PLACE OF AN EVENT NOTE,second,Undefined,#,Undefined,false,2
+520,"SUMMARY, ETC.",first,Display constant controller,#,Summary,false,1
+520,"SUMMARY, ETC.",first,Display constant controller,0,Subject,false,2
+520,"SUMMARY, ETC.",first,Display constant controller,1,Review,false,3
+520,"SUMMARY, ETC.",first,Display constant controller,2,Scope and content,false,4
+520,"SUMMARY, ETC.",first,Display constant controller,3,Abstract,false,5
+520,"SUMMARY, ETC.",first,Display constant controller,4,Content advice,false,6
+520,"SUMMARY, ETC.",first,Display constant controller,8,No display constant generated,false,7
+520,"SUMMARY, ETC.",second,Undefined,#,Undefined,false,8
+521,TARGET AUDIENCE NOTE,first,Display constant controller,#,Audience,false,1
+521,TARGET AUDIENCE NOTE,first,Display constant controller,0,Reading grade level,false,2
+521,TARGET AUDIENCE NOTE,first,Display constant controller,1,Interest age level,false,3
+521,TARGET AUDIENCE NOTE,first,Display constant controller,2,Interest grade level,false,4
+521,TARGET AUDIENCE NOTE,first,Display constant controller,3,Special audience characteristics,false,5
+521,TARGET AUDIENCE NOTE,first,Display constant controller,4,Motivation interest level,false,6
+521,TARGET AUDIENCE NOTE,first,Display constant controller,8,No display constant generated,false,7
+521,TARGET AUDIENCE NOTE,second,Undefined,#,Undefined,false,8
+522,GEOGRAPHIC COVERAGE NOTE,first,Display constant controller,#,Geographic coverage,false,1
+522,GEOGRAPHIC COVERAGE NOTE,first,Display constant controller,8,No display constant generated,false,2
+522,GEOGRAPHIC COVERAGE NOTE,second,Undefined,#,Undefined,false,3
+523,TIME PERIOD OF CONTENT NOTE (NR),first,Undefined,#,Undefined,false,1
+523,TIME PERIOD OF CONTENT NOTE (NR),second,Undefined,#,Undefined,false,2
+524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,first,Display constant controller,#,Cite as,false,1
+524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,first,Display constant controller,8,No display constant generated,false,2
+524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,second,Undefined,#,Undefined,false,3
+525,SUPPLEMENT NOTE,first,Undefined,#,Undefined,false,1
+525,SUPPLEMENT NOTE,second,Undefined,#,Undefined,false,2
+526,STUDY PROGRAM INFORMATION NOTE,first,Display constant controller,0,Reading program,false,1
+526,STUDY PROGRAM INFORMATION NOTE,first,Display constant controller,8,No display constant generated,false,2
+526,STUDY PROGRAM INFORMATION NOTE,second,Undefined,#,Undefined,false,3
+527,CENSORSHIP NOTE,first,Undefined,#,Undefined,false,1
+527,CENSORSHIP NOTE,second,Undefined,#,Undefined,false,2
+530,ADDITIONAL PHYSICAL FORM AVAILABLE NOTE,first,Undefined,#,Undefined,false,1
+530,ADDITIONAL PHYSICAL FORM AVAILABLE NOTE,second,Undefined,#,Undefined,false,2
+532,ACCESSIBILITY NOTE,first,Display constant controller,0,Accessibility technical details,false,1
+532,ACCESSIBILITY NOTE,first,Display constant controller,1,Accessibility features,false,2
+532,ACCESSIBILITY NOTE,first,Display constant controller,2,Accessibility deficiencies,false,3
+532,ACCESSIBILITY NOTE,first,Display constant controller,8,No display constant generated,false,4
+532,ACCESSIBILITY NOTE,second,Undefined,#,Undefined,false,5
+533,REPRODUCTION NOTE,first,Undefined,#,Undefined,false,1
+533,REPRODUCTION NOTE,second,Undefined,#,Undefined,false,2
+534,ORIGINAL VERSION NOTE,first,Undefined,#,Undefined,false,1
+534,ORIGINAL VERSION NOTE,second,Undefined,#,Undefined,false,2
+534,ORIGINAL VERSION NOTE,first,Specifies presence of series statement on original (BK MP MU VM SE),0,Note excludes series of original,false,3
+534,ORIGINAL VERSION NOTE,first,Specifies presence of series statement on original (BK MP MU VM SE),1,Note includes series of original,false,4
+535,LOCATION OF ORIGINALS/DUPLICATES NOTE,first,Additional information about custodian,0,Repository (AM),true,1
+535,LOCATION OF ORIGINALS/DUPLICATES NOTE,first,Additional information about custodian,1,Holder of originals,false,2
+535,LOCATION OF ORIGINALS/DUPLICATES NOTE,first,Additional information about custodian,2,Holder of duplicates,false,3
+535,LOCATION OF ORIGINALS/DUPLICATES NOTE,first,Additional information about custodian,3,Holder of oral tapes (AM),true,4
+535,LOCATION OF ORIGINALS/DUPLICATES NOTE,second,Undefined,#,Undefined,false,5
+536,FUNDING INFORMATION NOTE,first,Undefined,#,Undefined,false,1
+536,FUNDING INFORMATION NOTE,second,Undefined,#,Undefined,false,2
+537,SOURCE OF DATA NOTE (NR),first,Display constant controller,#,No information provided,false,1
+537,SOURCE OF DATA NOTE (NR),first,Display constant controller,8,No display constant generated,false,2
+537,SOURCE OF DATA NOTE (NR),second,Undefined,#,Undefined,false,3
+538,SYSTEM DETAILS NOTE,first,Undefined,#,Undefined,false,1
+538,SYSTEM DETAILS NOTE,second,Undefined,#,Undefined,false,2
+540,TERMS GOVERNING USE AND REPRODUCTION NOTE,first,Undefined,#,Undefined,false,1
+540,TERMS GOVERNING USE AND REPRODUCTION NOTE,second,Undefined,#,Undefined,false,2
+541,IMMEDIATE SOURCE OF ACQUISITION NOTE,first,Privacy,#,No information provided,false,1
+541,IMMEDIATE SOURCE OF ACQUISITION NOTE,first,Privacy,0,Private,false,2
+541,IMMEDIATE SOURCE OF ACQUISITION NOTE,first,Privacy,1,Not private,false,3
+541,IMMEDIATE SOURCE OF ACQUISITION NOTE,second,Undefined,#,Undefined,false,4
+542,INFORMATION RELATING TO COPYRIGHT STATUS,first,Privacy,#,No information provided,false,1
+542,INFORMATION RELATING TO COPYRIGHT STATUS,first,Privacy,0,Private,false,2
+542,INFORMATION RELATING TO COPYRIGHT STATUS,first,Privacy,1,Not private,false,3
+542,INFORMATION RELATING TO COPYRIGHT STATUS,second,Undefined,#,Undefined,false,4
+543,SOLICITATION INFORMATION NOTE,first,Undefined,#,Undefined,false,1
+543,SOLICITATION INFORMATION NOTE,second,Undefined,#,Undefined,false,2
+544,LOCATION OF OTHER ARCHIVAL MATERIALS NOTE,first,Relationship,#,No information provided,false,1
+544,LOCATION OF OTHER ARCHIVAL MATERIALS NOTE,first,Relationship,0,Associated materials,false,2
+544,LOCATION OF OTHER ARCHIVAL MATERIALS NOTE,first,Relationship,1,Related materials,false,3
+544,LOCATION OF OTHER ARCHIVAL MATERIALS NOTE,second,Undefined,#,Undefined,false,4
+545,BIOGRAPHICAL OR HISTORICAL DATA,first,Type of data,#,No information provided,false,1
+545,BIOGRAPHICAL OR HISTORICAL DATA,first,Type of data,0,Biographical sketch,false,2
+545,BIOGRAPHICAL OR HISTORICAL DATA,first,Type of data,1,Administrative history,false,3
+545,BIOGRAPHICAL OR HISTORICAL DATA,second,Undefined,#,Undefined,false,4
+546,LANGUAGE NOTE,first,Undefined,#,Undefined,false,1
+546,LANGUAGE NOTE,second,Undefined,#,Undefined,false,2
+547,FORMER TITLE COMPLEXITY NOTE,first,Undefined,#,Undefined,false,1
+547,FORMER TITLE COMPLEXITY NOTE,second,Undefined,#,Undefined,false,2
+550,ISSUING BODY NOTE,first,Undefined,#,Undefined,false,1
+550,ISSUING BODY NOTE,second,Undefined,#,Undefined,false,2
+550,ISSUING BODY NOTE,first,Existence of additional information (SE),0,Repetitious,false,3
+550,ISSUING BODY NOTE,first,Existence of additional information (SE),1,Not repetitious,false,4
+552,ENTITY AND ATTRIBUTE INFORMATION NOTE,first,Undefined,#,Undefined,false,1
+552,ENTITY AND ATTRIBUTE INFORMATION NOTE,second,Undefined,#,Undefined,false,2
+555,CUMULATIVE INDEX/FINDING AIDS NOTE,first,Display constant controller,#,Indexes,false,1
+555,CUMULATIVE INDEX/FINDING AIDS NOTE,first,Display constant controller,0,Finding aids,false,2
+555,CUMULATIVE INDEX/FINDING AIDS NOTE,first,Display constant controller,8,No display constant generated,false,3
+555,CUMULATIVE INDEX/FINDING AIDS NOTE,second,Undefined,#,Undefined,false,4
+556,INFORMATION ABOUT DOCUMENTATION NOTE,first,Display constant controller,#,Documentation,false,1
+556,INFORMATION ABOUT DOCUMENTATION NOTE,first,Display constant controller,8,No display constant generated,false,2
+556,INFORMATION ABOUT DOCUMENTATION NOTE,second,Undefined,#,Undefined,false,3
+561,OWNERSHIP AND CUSTODIAL HISTORY,first,Privacy,#,No information provided,false,1
+561,OWNERSHIP AND CUSTODIAL HISTORY,first,Privacy,0,Private,false,2
+561,OWNERSHIP AND CUSTODIAL HISTORY,first,Privacy,1,Not private,false,3
+561,OWNERSHIP AND CUSTODIAL HISTORY,second,Undefined,#,Undefined,false,4
+562,COPY AND VERSION IDENTIFICATION NOTE,first,Undefined,#,Undefined,false,1
+562,COPY AND VERSION IDENTIFICATION NOTE,second,Undefined,#,Undefined,false,2
+563,BINDING INFORMATION,first,Undefined,#,Undefined,false,1
+563,BINDING INFORMATION,second,Undefined,#,Undefined,false,2
+565,CASE FILE CHARACTERISTICS NOTE,first,Display constant controller,#,File size,false,1
+565,CASE FILE CHARACTERISTICS NOTE,first,Display constant controller,0,Case file characteristics,false,2
+565,CASE FILE CHARACTERISTICS NOTE,first,Display constant controller,8,No display constant generated,false,3
+565,CASE FILE CHARACTERISTICS NOTE,second,Undefined,#,Undefined,false,4
+567,METHODOLOGY NOTE,first,Display constant controller,#,Methodology,false,1
+567,METHODOLOGY NOTE,first,Display constant controller,8,No display constant generated,false,2
+567,METHODOLOGY NOTE,second,Undefined,#,Undefined,false,3
+570,EDITOR NOTE,first,Undefined,#,Undefined,false,1
+570,EDITOR NOTE,second,Undefined,#,Undefined,false,2
+580,LINKING ENTRY COMPLEXITY NOTE,first,Undefined,#,Undefined,false,1
+580,LINKING ENTRY COMPLEXITY NOTE,second,Undefined,#,Undefined,false,2
+581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,first,Display constant controller,#,Publications,false,1
+581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,first,Display constant controller,8,No display constant generated,false,2
+581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,second,Undefined,#,Undefined,false,3
+582,RELATED COMPUTER FILES NOTE (R),first,Display constant controller,#,No information provided,false,1
+582,RELATED COMPUTER FILES NOTE (R),first,Display constant controller,8,No display constant generated,false,2
+582,RELATED COMPUTER FILES NOTE (R),second,Undefined,#,Undefined,false,3
+583,ACTION NOTE,first,Privacy,#,No information provided,false,1
+583,ACTION NOTE,first,Privacy,0,Private,false,2
+583,ACTION NOTE,first,Privacy,1,Not private,false,3
+583,ACTION NOTE,second,Undefined,#,Undefined,false,4
+584,ACCUMULATION AND FREQUENCY OF USE NOTE,first,Undefined,#,Undefined,false,1
+584,ACCUMULATION AND FREQUENCY OF USE NOTE,second,Undefined,#,Undefined,false,2
+585,EXHIBITIONS NOTE,first,Undefined,#,Undefined,false,1
+585,EXHIBITIONS NOTE,second,Undefined,#,Undefined,false,2
+586,AWARDS NOTE,first,Display constant controller,#,Awards,false,1
+586,AWARDS NOTE,first,Display constant controller,8,No display constant generated,false,2
+586,AWARDS NOTE,second,Undefined,#,Undefined,false,3
+588,SOURCE OF DESCRIPTION NOTE,first,Display constant controller,#,No information provided,false,1
+588,SOURCE OF DESCRIPTION NOTE,first,Display constant controller,0,Source of description,false,2
+588,SOURCE OF DESCRIPTION NOTE,first,Display constant controller,1,Latest issue consulted,false,3
+588,SOURCE OF DESCRIPTION NOTE,second,Undefined,#,Undefined,false,4
+590,LOCAL NOTE,first,Undefined,#,Undefined,false,1
+590,LOCAL NOTE,second,Undefined,#,Undefined,false,2
+590,RECEIPT DATE NOTE,first,Undefined,#,Undefined,false,1
+590,RECEIPT DATE NOTE,second,Undefined,#,Undefined,false,2
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,0,Forename,false,1
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,1,Surname,false,2
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,2,Multiple surname,true,3
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,3,Family name,false,4
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,0,Library of Congress Subject Headings,false,5
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,6
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,2,Medical Subject Headings,false,7
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,3,National Agricultural Library subject authority file,false,8
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,4,Source not specified,false,9
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,5,Canadian Subject Headings,false,10
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,6,Répertoire de vedettes-matière,false,11
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,second,Thesaurus,7,Source specified in subfield $2,false,12
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,0,Inverted name,false,1
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,1,Jurisdiction name,false,2
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,2,Name in direct order,false,3
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,0,Library of Congress Subject Headings,false,4
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,5
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,2,Medical Subject Headings,false,6
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,3,National Agricultural Library subject authority file,false,7
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,4,Source not specified,false,8
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,5,Canadian Subject Headings,false,9
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,6,Répertoire de vedettes-matière,false,10
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,second,Thesaurus,7,Source specified in subfield $2,false,11
+611,SUBJECT ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,0,Inverted name,false,1
+611,SUBJECT ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,1,Jurisdiction name,false,2
+611,SUBJECT ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,2,Name in direct order,false,3
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,0,Library of Congress Subject Headings,false,4
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,5
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,2,Medical Subject Headings,false,6
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,3,National Agricultural Library subject authority file,false,7
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,4,Source not specified,false,8
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,5,Canadian Subject Headings,false,9
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,6,Répertoire de vedettes-matière,false,10
+611,SUBJECT ADDED ENTRY--MEETING NAME,second,Thesaurus,7,Source specified in subfield $2,false,11
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,first,Nonfiling characters,0-9,Number of nonfiling characters,false,1
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,first,Nonfiling characters,#,Nonfiling characters not specified,true,2
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,0,Library of Congress Subject Headings,false,3
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,4
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,2,Medical Subject Headings,false,5
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,3,National Agricultural Library subject authority file,false,6
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,4,Source not specified,false,7
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,5,Canadian Subject Headings,false,8
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,6,Répertoire de vedettes-matière,false,9
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,second,Thesaurus,7,Source specified in subfield $2,false,10
+647,SUBJECT ADDED ENTRY--NAMED EVENT,first,Undefined,#,Undefined,false,1
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,0,Library of Congress Subject Headings,false,2
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,3
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,2,Medical Subject Headings,false,4
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,3,National Agricultural Library subject authority file,false,5
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,4,Source not specified,false,6
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,5,Canadian Subject Headings,false,7
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,6,Répertoire de vedettes-matière,false,8
+647,SUBJECT ADDED ENTRY--NAMED EVENT,second,Thesaurus,7,Source specified in subfield $2,false,9
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,first,Undefined,#,Undefined,false,1
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,first,Type of date or time period,#,No information provided,true,2
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,first,Type of date or time period,0,Date or time period covered or depicted,true,3
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,first,Type of date or time period,1,Date or time period of creation or origin,true,4
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,0,Library of Congress Subject Headings,false,5
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,6
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,2,Medical Subject Headings,false,7
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,3,National Agricultural Library subject authority file,false,8
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,4,Source not specified,false,9
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,5,Canadian Subject Headings,false,10
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,6,Répertoire de vedettes-matière,false,11
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,second,Thesaurus,7,Source specified in subfield $2,false,12
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,first,Level of subject,#,No information provided,false,1
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,first,Level of subject,0,No level specified,false,2
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,first,Level of subject,1,Primary,false,3
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,first,Level of subject,2,Secondary,false,4
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,0,Library of Congress Subject Headings,false,5
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,6
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,2,Medical Subject Headings,false,7
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,3,National Agricultural Library subject authority file,false,8
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,4,Source not specified,false,9
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,5,Canadian Subject Headings,false,10
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,6,Répertoire de vedettes-matière,false,11
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,second,Thesaurus,7,Source specified in subfield $2,false,12
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,first,Undefined,#,Undefined,false,1
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,0,Library of Congress Subject Headings,false,2
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,3
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,2,Medical Subject Headings,false,4
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,3,National Agricultural Library subject authority file,false,5
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,4,Source not specified,false,6
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,5,Canadian Subject Headings,false,7
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,6,Répertoire de vedettes-matière,false,8
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,second,Thesaurus,7,Source specified in subfield $2,false,9
+652,SUBJECT ADDED ENTRY--REVERSED GEOGRAPHIC,first,Undefined,#,Undefined,false,1
+652,SUBJECT ADDED ENTRY--REVERSED GEOGRAPHIC,second,Undefined,#,Undefined,false,2
+653,INDEX TERM--UNCONTROLLED,first,Level of index term,#,No information provided,false,1
+653,INDEX TERM--UNCONTROLLED,first,Level of index term,0,No level specified,false,2
+653,INDEX TERM--UNCONTROLLED,first,Level of index term,1,Primary,false,3
+653,INDEX TERM--UNCONTROLLED,first,Level of index term,2,Secondary,false,4
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,#,No information provided,false,5
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,0,Topical term,false,6
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,1,Personal name,false,7
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,2,Corporate name,false,8
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,3,Meeting name,false,9
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,4,Chronological term,false,10
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,5,Geographic name,false,11
+653,INDEX TERM--UNCONTROLLED,second,Type of term or name,6,Genre/form term,false,12
+654,SUBJECT ADDED ENTRY--FACETED TOPICAL TERMS,first,Level of subject,#,No information provided,false,1
+654,SUBJECT ADDED ENTRY--FACETED TOPICAL TERMS,first,Level of subject,0,No level specified,false,2
+654,SUBJECT ADDED ENTRY--FACETED TOPICAL TERMS,first,Level of subject,1,Primary,false,3
+654,SUBJECT ADDED ENTRY--FACETED TOPICAL TERMS,first,Level of subject,2,Secondary,false,4
+654,SUBJECT ADDED ENTRY--FACETED TOPICAL TERMS,second,Undefined,#,Undefined,false,5
+655,INDEX TERM--GENRE/FORM,first,Type of heading,#,Basic,false,1
+655,INDEX TERM--GENRE/FORM,first,Type of heading,0,Faceted,false,2
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,0,Library of Congress Subject Headings,false,3
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,1,Library of Congress Children's and Young Adults' Subject Headings,false,4
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,2,Medical Subject Headings,false,5
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,3,National Agricultural Library subject authority file,false,6
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,4,Source not specified,false,7
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,5,Canadian Subject Headings,false,8
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,6,Répertoire de vedettes-matière,false,9
+655,INDEX TERM--GENRE/FORM,second,Thesaurus,7,Source specified in subfield $2,false,10
+656,INDEX TERM--OCCUPATION,first,Undefined,#,Undefined,false,1
+656,INDEX TERM--OCCUPATION,second,Source of term,7,Source specified in subfield $2,false,2
+657,INDEX TERM--FUNCTION,first,Undefined,#,Undefined,false,1
+657,INDEX TERM--FUNCTION,second,Source of term,7,Source specified in subfield $2,false,2
+658,INDEX TERM--CURRICULUM OBJECTIVE,first,Undefined,#,Undefined,false,1
+658,INDEX TERM--CURRICULUM OBJECTIVE,second,Undefined,#,Undefined,false,2
+662,SUBJECT ADDED ENTRY--HIERARCHICAL PLACE NAME,first,Undefined,#,Undefined,false,1
+662,SUBJECT ADDED ENTRY--HIERARCHICAL PLACE NAME,second,Undefined,#,Undefined,false,2
+688,SUBJECT ADDED ENTRY--TYPE OF ENTITY UNSPECIFIED,first,Undefined,#,Undefined,false,1
+688,SUBJECT ADDED ENTRY--TYPE OF ENTITY UNSPECIFIED,second,"Source of name, title, or term",#,No information provided,false,2
+688,SUBJECT ADDED ENTRY--TYPE OF ENTITY UNSPECIFIED,second,"Source of name, title, or term",7,Source specified in subfield $2,false,3
+700,ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,0,Forename,false,1
+700,ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,1,Surname,false,2
+700,ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,2,Multiple surname,true,3
+700,ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,3,Family name,false,4
+700,ADDED ENTRY--PERSONAL NAME,second,Type of added entry,#,No information provided,false,5
+700,ADDED ENTRY--PERSONAL NAME,second,Type of added entry,0,Alternative entry (BK CF MP MU SE MX),true,6
+700,ADDED ENTRY--PERSONAL NAME,second,Type of added entry,1,Secondary entry (BK CF MP MU SE MX),true,7
+700,ADDED ENTRY--PERSONAL NAME,second,Type of added entry,1,Printed on card (VM),true,8
+700,ADDED ENTRY--PERSONAL NAME,second,Type of added entry,2,Analytical entry,false,9
+700,ADDED ENTRY--PERSONAL NAME,second,Type of added entry,3,Not printed on card (VM),true,10
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),first,Type of personal name entry element,0,Forename,false,1
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),first,Type of personal name entry element,1,Single surname,false,2
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),first,Type of personal name entry element,2,Multiple surname,false,3
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),first,Type of personal name entry element,3,Family name,false,4
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),second,Type of added entry,0,Alternative entry,false,5
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),second,Type of added entry,1,Secondary entry,false,6
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),second,Type of added entry,2,Analytical entry,false,7
+710,ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,0,Inverted name,false,1
+710,ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,1,Jurisdiction name,false,2
+710,ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,2,Name in direct order,false,3
+710,ADDED ENTRY--CORPORATE NAME,second,Type of added entry,#,No information provided,false,4
+710,ADDED ENTRY--CORPORATE NAME,second,Type of added entry,0,Alternative entry (BK CF MP MU SE MX),true,5
+710,ADDED ENTRY--CORPORATE NAME,second,Type of added entry,1,Secondary entry (BK CF MP MU SE MX),true,6
+710,ADDED ENTRY--CORPORATE NAME,second,Type of added entry,1,Printed on card (VM),true,7
+710,ADDED ENTRY--CORPORATE NAME,second,Type of added entry,2,Analytical entry,false,8
+710,ADDED ENTRY--CORPORATE NAME,second,Type of added entry,3,Not printed on card (VM),true,9
+711,ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,0,Inverted name,false,1
+711,ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,1,Jurisdiction name,false,2
+711,ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,2,Name in direct order,false,3
+711,ADDED ENTRY--MEETING NAME,second,Type of added entry,#,No information provided,false,4
+711,ADDED ENTRY--MEETING NAME,second,Type of added entry,0,Alternative entry (BK CF MP MU SE MX),true,5
+711,ADDED ENTRY--MEETING NAME,second,Type of added entry,1,Secondary entry (BK CF MP MU SE MX),true,6
+711,ADDED ENTRY--MEETING NAME,second,Type of added entry,1,Printed on card (VM),true,7
+711,ADDED ENTRY--MEETING NAME,second,Type of added entry,2,Analytical entry,false,8
+711,ADDED ENTRY--MEETING NAME,second,Type of added entry,3,Not printed on card (VM),true,9
+715,ADDED ENTRY--CORPORATE NAME (PERFORMING GROUP),first,Type of corporate name entry element,0,Inverted name,false,1
+715,ADDED ENTRY--CORPORATE NAME (PERFORMING GROUP),first,Type of corporate name entry element,1,Jurisdiction name,false,2
+715,ADDED ENTRY--CORPORATE NAME (PERFORMING GROUP),first,Type of corporate name entry element,2,Name in direct order,false,3
+715,ADDED ENTRY--CORPORATE NAME (PERFORMING GROUP),second,Type of added entry,0,Alternative entry,false,4
+715,ADDED ENTRY--CORPORATE NAME (PERFORMING GROUP),second,Type of added entry,1,Secondary entry,false,5
+715,ADDED ENTRY--CORPORATE NAME (PERFORMING GROUP),second,Type of added entry,2,Analytical entry,false,6
+720,ADDED ENTRY--UNCONTROLLED NAME,first,Type of name,#,Not specified,false,1
+720,ADDED ENTRY--UNCONTROLLED NAME,first,Type of name,1,Personal,false,2
+720,ADDED ENTRY--UNCONTROLLED NAME,first,Type of name,2,Other,false,3
+720,ADDED ENTRY--UNCONTROLLED NAME,second,Undefined,#,Undefined,false,4
+730,ADDED ENTRY--UNIFORM TITLE,first,Nonfiling characters,0-9,Number of nonfiling characters,false,1
+730,ADDED ENTRY--UNIFORM TITLE,first,Nonfiling characters,#,Nonfiling characters not specified,true,2
+730,ADDED ENTRY--UNIFORM TITLE,second,Type of added entry,#,No information provided,false,3
+730,ADDED ENTRY--UNIFORM TITLE,second,Type of added entry,0,Alternative entry (BK CF MP MU SE MX),true,4
+730,ADDED ENTRY--UNIFORM TITLE,second,Type of added entry,1,Secondary entry (BK CF MP MU SE MX),true,5
+730,ADDED ENTRY--UNIFORM TITLE,second,Type of added entry,1,Printed on card (VM),true,6
+730,ADDED ENTRY--UNIFORM TITLE,second,Type of added entry,2,Analytical entry,false,7
+730,ADDED ENTRY--UNIFORM TITLE,second,Type of added entry,3,Not printed on card (VM),true,8
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,first,Nonfiling characters,0-9,Number of nonfiling characters,false,1
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,first,Nonfiling characters,#,Nonfiling characters not specified,true,2
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,second,Type of added entry,#,No information provided,false,3
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,second,Type of added entry,0,Alternative entry (BK AM CF MP MU),true,4
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,second,Type of added entry,1,Secondary entry (BK AM CF MP MU),true,5
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,second,Type of added entry,1,Printed on card (VM),true,6
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,second,Type of added entry,2,Analytical entry,false,7
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,second,Type of added entry,3,Not printed on card (VM),true,8
+751,ADDED ENTRY--GEOGRAPHIC NAME,first,Undefined,#,Undefined,false,1
+751,ADDED ENTRY--GEOGRAPHIC NAME,second,Undefined,#,Undefined,false,2
+752,ADDED ENTRY--HIERARCHICAL PLACE NAME,first,Undefined,#,Undefined,false,1
+752,ADDED ENTRY--HIERARCHICAL PLACE NAME,second,Undefined,#,Undefined,false,2
+753,SYSTEM DETAILS ACCESS TO COMPUTER FILES,first,Undefined,#,Undefined,false,1
+753,SYSTEM DETAILS ACCESS TO COMPUTER FILES,second,Undefined,#,Undefined,false,2
+754,ADDED ENTRY--TAXONOMIC IDENTIFICATION,first,Undefined,#,Undefined,false,1
+754,ADDED ENTRY--TAXONOMIC IDENTIFICATION,second,Undefined,#,Undefined,false,2
+755,ADDED ENTRY--PHYSICAL CHARACTERISTICS,first,Undefined,#,Undefined,false,1
+755,ADDED ENTRY--PHYSICAL CHARACTERISTICS,second,Undefined,#,Undefined,false,2
+758,RESOURCE IDENTIFIER,first,Undefined,#,Undefined,false,1
+758,RESOURCE IDENTIFIER,second,Undefined,#,Undefined,false,2
+760,MAIN SERIES ENTRY,first,Note controller,0,Display note,false,1
+760,MAIN SERIES ENTRY,first,Note controller,1,Do not display note,false,2
+760,MAIN SERIES ENTRY,second,Display constant controller,#,Main series,false,3
+760,MAIN SERIES ENTRY,second,Display constant controller,8,No display constant generated,false,4
+762,SUBSERIES ENTRY,first,Note controller,0,Display note,false,1
+762,SUBSERIES ENTRY,first,Note controller,1,Do not display note,false,2
+762,SUBSERIES ENTRY,second,Display constant controller,#,Has subseries,false,3
+762,SUBSERIES ENTRY,second,Display constant controller,8,No display constant generated,false,4
+765,ORIGINAL LANGUAGE ENTRY,first,Note controller,0,Display note,false,1
+765,ORIGINAL LANGUAGE ENTRY,first,Note controller,1,Do not display note,false,2
+765,ORIGINAL LANGUAGE ENTRY,second,Display constant controller,#,Translation of,false,3
+765,ORIGINAL LANGUAGE ENTRY,second,Display constant controller,8,No display constant generated,false,4
+767,TRANSLATION ENTRY,first,Note controller,0,Display note,false,1
+767,TRANSLATION ENTRY,first,Note controller,1,Do not display note,false,2
+767,TRANSLATION ENTRY,second,Display constant controller,#,Translated as,false,3
+767,TRANSLATION ENTRY,second,Display constant controller,8,No display constant generated,false,4
+770,SUPPLEMENT/SPECIAL ISSUE ENTRY,first,Note controller,0,Display note,false,1
+770,SUPPLEMENT/SPECIAL ISSUE ENTRY,first,Note controller,1,Do not display note,false,2
+770,SUPPLEMENT/SPECIAL ISSUE ENTRY,second,Display constant controller,#,Has supplement,false,3
+770,SUPPLEMENT/SPECIAL ISSUE ENTRY,second,Display constant controller,8,No display constant generated,false,4
+772,SUPPLEMENT PARENT ENTRY,first,Note controller,0,Display note,false,1
+772,SUPPLEMENT PARENT ENTRY,first,Note controller,1,Do not display note,false,2
+772,SUPPLEMENT PARENT ENTRY,second,Display constant controller,#,Supplement to,false,3
+772,SUPPLEMENT PARENT ENTRY,second,Display constant controller,0,Parent,false,4
+772,SUPPLEMENT PARENT ENTRY,second,Display constant controller,8,No display constant generated,false,5
+773,HOST ITEM ENTRY,first,Note controller,0,Display note,false,1
+773,HOST ITEM ENTRY,first,Note controller,1,Do not display note,false,2
+773,HOST ITEM ENTRY,second,Display constant controller,#,In,false,3
+773,HOST ITEM ENTRY,second,Display constant controller,8,No display constant generated,false,4
+774,CONSTITUENT UNIT ENTRY,first,Note controller,0,Display note,false,1
+774,CONSTITUENT UNIT ENTRY,first,Note controller,1,Do not display note,false,2
+774,CONSTITUENT UNIT ENTRY,second,Display constant controller,#,Constituent unit,false,3
+774,CONSTITUENT UNIT ENTRY,second,Display constant controller,8,No display constant generated,false,4
+775,OTHER EDITION ENTRY,first,Note controller,0,Display note,false,1
+775,OTHER EDITION ENTRY,first,Note controller,1,Do not display note,false,2
+775,OTHER EDITION ENTRY,second,Display constant controller,#,Other edition available,false,3
+775,OTHER EDITION ENTRY,second,Display constant controller,8,No display constant generated,false,4
+775,OTHER EDITION ENTRY,second,Edition entry same as main entry or title (SE),0,Entry not the same,false,5
+775,OTHER EDITION ENTRY,second,Edition entry same as main entry or title (SE),1,Entry is the same as title,false,6
+775,OTHER EDITION ENTRY,second,Edition entry same as main entry or title (SE),2,Entry is the same as main entry and title,false,7
+776,ADDITIONAL PHYSICAL FORM ENTRY,first,Note controller,0,Display note,false,1
+776,ADDITIONAL PHYSICAL FORM ENTRY,first,Note controller,1,Do not display note,false,2
+776,ADDITIONAL PHYSICAL FORM ENTRY,second,Display constant controller,#,Available in another form,false,3
+776,ADDITIONAL PHYSICAL FORM ENTRY,second,Display constant controller,8,No display constant generated,false,4
+777,ISSUED WITH ENTRY,first,Note controller,0,Display note,false,1
+777,ISSUED WITH ENTRY,first,Note controller,1,Do not display note,false,2
+777,ISSUED WITH ENTRY,second,Display constant controller,#,Issued with,false,3
+777,ISSUED WITH ENTRY,second,Display constant controller,8,No display constant generated,false,4
+780,PRECEDING ENTRY,first,Note controller,0,Display note,false,1
+780,PRECEDING ENTRY,first,Note controller,1,Do not display note,false,2
+780,PRECEDING ENTRY,second,Type of relationship,0,Continues,false,3
+780,PRECEDING ENTRY,second,Type of relationship,1,Continues in part,false,4
+780,PRECEDING ENTRY,second,Type of relationship,2,Supersedes,false,5
+780,PRECEDING ENTRY,second,Type of relationship,3,Supersedes in part,false,6
+780,PRECEDING ENTRY,second,Type of relationship,4,Formed by the union of ... and ...,false,7
+780,PRECEDING ENTRY,second,Type of relationship,5,Absorbed,false,8
+780,PRECEDING ENTRY,second,Type of relationship,6,Absorbed in part,false,9
+780,PRECEDING ENTRY,second,Type of relationship,7,Separated from,false,10
+785,SUCCEEDING ENTRY,first,Note controller,0,Display note,false,1
+785,SUCCEEDING ENTRY,first,Note controller,1,Do not display note,false,2
+785,SUCCEEDING ENTRY,second,Type of relationship,0,Continued by,false,3
+785,SUCCEEDING ENTRY,second,Type of relationship,1,Continued in part by,false,4
+785,SUCCEEDING ENTRY,second,Type of relationship,2,Superseded by,false,5
+785,SUCCEEDING ENTRY,second,Type of relationship,3,Superseded in part by,false,6
+785,SUCCEEDING ENTRY,second,Type of relationship,4,Absorbed by,false,7
+785,SUCCEEDING ENTRY,second,Type of relationship,5,Absorbed in part by,false,8
+785,SUCCEEDING ENTRY,second,Type of relationship,6,Split into ... and ...,false,9
+785,SUCCEEDING ENTRY,second,Type of relationship,7,Merged with ... to form ...,false,10
+785,SUCCEEDING ENTRY,second,Type of relationship,8,Changed back to,false,11
+786,DATA SOURCE ENTRY,first,Note controller,0,Display note,false,1
+786,DATA SOURCE ENTRY,first,Note controller,1,Do not display note,false,2
+786,DATA SOURCE ENTRY,second,Display constant controller,#,Data source,false,3
+786,DATA SOURCE ENTRY,second,Display constant controller,8,No display constant generated,false,4
+787,OTHER RELATIONSHIP ENTRY,first,Note controller,0,Display note,false,1
+787,OTHER RELATIONSHIP ENTRY,first,Note controller,1,Do not display note,false,2
+787,OTHER RELATIONSHIP ENTRY,second,Display constant controller,#,Related item,false,3
+787,OTHER RELATIONSHIP ENTRY,second,Display constant controller,8,No display constant generated,false,4
+788,PARALLEL DESCRIPTION IN ANOTHER LANGUAGE OF CATALOGING,first,Note controller,0,Display note,false,1
+788,PARALLEL DESCRIPTION IN ANOTHER LANGUAGE OF CATALOGING,first,Note controller,1,Do not display note,false,2
+788,PARALLEL DESCRIPTION IN ANOTHER LANGUAGE OF CATALOGING,second,Display constant controller,#,Parallel description in another language of cataloging,false,3
+788,PARALLEL DESCRIPTION IN ANOTHER LANGUAGE OF CATALOGING,second,Display constant controller,8,No display constant generated,false,4
+800,SERIES ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,0,Forename,false,1
+800,SERIES ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,1,Surname,false,2
+800,SERIES ADDED ENTRY--PERSONAL NAME,first,Type of personal name entry element,3,Family name,false,3
+800,SERIES ADDED ENTRY--PERSONAL NAME,second,Undefined,#,Undefined,false,4
+810,SERIES ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,0,Inverted name,false,1
+810,SERIES ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,1,Jurisdiction name,false,2
+810,SERIES ADDED ENTRY--CORPORATE NAME,first,Type of corporate name entry element,2,Name in direct order,false,3
+810,SERIES ADDED ENTRY--CORPORATE NAME,second,Undefined,#,Undefined,false,4
+811,SERIES ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,0,Inverted name,false,1
+811,SERIES ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,1,Jurisdiction name,false,2
+811,SERIES ADDED ENTRY--MEETING NAME,first,Type of meeting name entry element,2,Name in direct order,false,3
+811,SERIES ADDED ENTRY--MEETING NAME,second,Undefined,#,Undefined,false,4
+830,SERIES ADDED ENTRY--UNIFORM TITLE,first,Undefined,#,Undefined,false,1
+830,SERIES ADDED ENTRY--UNIFORM TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters,false,2
+840,SERIES ADDED ENTRY--TITLE,first,Undefined,#,Undefined,false,1
+840,SERIES ADDED ENTRY--TITLE,second,Nonfiling characters,0-9,Number of nonfiling characters,false,2
+850,HOLDING INSTITUTION,first,Undefined,#,Undefined,false,1
+850,HOLDING INSTITUTION,second,Undefined,#,Undefined,false,2
+851,LOCATION,first,Undefined,#,Undefined,false,1
+851,LOCATION,second,Undefined,#,Undefined,false,2
+852,LOCATION,first,Shelving scheme,#,No information provided,false,1
+852,LOCATION,first,Shelving scheme,0,Library of Congress classification,false,2
+852,LOCATION,first,Shelving scheme,1,Dewey Decimal classification,false,3
+852,LOCATION,first,Shelving scheme,2,National Library of Medicine classification,false,4
+852,LOCATION,first,Shelving scheme,3,Superintendent of Documents classification,false,5
+852,LOCATION,first,Shelving scheme,4,Shelving control number,false,6
+852,LOCATION,first,Shelving scheme,5,Title,false,7
+852,LOCATION,first,Shelving scheme,6,Shelved separately,false,8
+852,LOCATION,first,Shelving scheme,7,Source specified in subfield $2,false,9
+852,LOCATION,first,Shelving scheme,8,Other scheme,false,10
+852,LOCATION,second,Shelving order,#,No information provided,false,11
+852,LOCATION,second,Shelving order,0,Not enumeration,false,12
+852,LOCATION,second,Shelving order,1,Primary enumeration,false,13
+852,LOCATION,second,Shelving order,2,Alternative enumeration,false,14
+856,ELECTRONIC LOCATION AND ACCESS,first,Access method,#,No information provided,false,1
+856,ELECTRONIC LOCATION AND ACCESS,first,Access method,0,Email,false,2
+856,ELECTRONIC LOCATION AND ACCESS,first,Access method,1,FTP,false,3
+856,ELECTRONIC LOCATION AND ACCESS,first,Access method,2,Remote login (Telnet),false,4
+856,ELECTRONIC LOCATION AND ACCESS,first,Access method,3,Dial-up,false,5
+856,ELECTRONIC LOCATION AND ACCESS,first,Access method,4,HTTP,false,6
+856,ELECTRONIC LOCATION AND ACCESS,first,Access method,7,Method specified in subfield $2,false,7
+856,ELECTRONIC LOCATION AND ACCESS,second,Relationship,#,No information provided,false,8
+856,ELECTRONIC LOCATION AND ACCESS,second,Relationship,0,Resource,false,9
+856,ELECTRONIC LOCATION AND ACCESS,second,Relationship,1,Version of resource,false,10
+856,ELECTRONIC LOCATION AND ACCESS,second,Relationship,2,Related resource,false,11
+856,ELECTRONIC LOCATION AND ACCESS,second,Relationship,3,Component part(s) of resource,false,12
+856,ELECTRONIC LOCATION AND ACCESS,second,Relationship,4,Version of component part(s) of resource,false,13
+856,ELECTRONIC LOCATION AND ACCESS,second,Relationship,8,No display constant generated,false,14
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,first,Access method,#,No information provided,false,1
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,first,Access method,1,FTP,false,2
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,first,Access method,4,HTTP,false,3
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,first,Access method,7,Method specified in subfield $2,false,4
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,second,Relationship,#,No information provided,false,5
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,second,Relationship,0,Resource,false,6
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,second,Relationship,1,Version of resource,false,7
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,second,Relationship,2,Related resource,false,8
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,second,Relationship,3,Component part(s) of resource,false,9
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,second,Relationship,4,Version of component part(s) of resource,false,10
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,second,Relationship,8,No display constant generated,false,11
+881,MANIFESTATION STATEMENTS,first,Undefined,#,Undefined,false,1
+881,MANIFESTATION STATEMENTS,second,Undefined,#,Undefined,false,2
+882,REPLACEMENT RECORD INFORMATION,first,Undefined,#,Undefined,false,1
+882,REPLACEMENT RECORD INFORMATION,second,Undefined,#,Undefined,false,2
+883,METADATA PROVENANCE,first,Method of assignment,#,No information provided/not applicable,false,1
+883,METADATA PROVENANCE,first,Method of assignment,0,Fully machine-generated,false,2
+883,METADATA PROVENANCE,first,Method of assignment,1,Partially machine-generated,false,3
+883,METADATA PROVENANCE,first,Method of assignment,2,Not machine-generated,false,4
+883,METADATA PROVENANCE,second,Undefined,#,Undefined,false,5
+884,DESCRIPTION CONVERSION INFORMATION,first,Undefined,#,Undefined,false,1
+884,DESCRIPTION CONVERSION INFORMATION,second,Undefined,#,Undefined,false,2
+885,MATCHING INFORMATION,first,Undefined,#,Undefined,false,1
+885,MATCHING INFORMATION,second,Undefined,#,Undefined,false,2
+886,FOREIGN MARC INFORMATION FIELD,first,Type of field,0,Leader,false,1
+886,FOREIGN MARC INFORMATION FIELD,first,Type of field,1,Variable control fields (002-009),false,2
+886,FOREIGN MARC INFORMATION FIELD,first,Type of field,2,Variable data fields (010-999),false,3
+886,FOREIGN MARC INFORMATION FIELD,second,Undefined,#,Undefined,false,4
+887,NON-MARC INFORMATION FIELD,first,Undefined,#,Undefined,false,1
+887,NON-MARC INFORMATION FIELD,second,Undefined,#,Undefined,false,2

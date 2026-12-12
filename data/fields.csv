@@ -1,0 +1,295 @@
+tag,name,repeatable,status,block,block_name,subfields
+001,CONTROL NUMBER,false,current,0XX,Numbers and codes,0
+003,CONTROL NUMBER IDENTIFIER,false,current,0XX,Numbers and codes,0
+005,DATE AND TIME OF LATEST TRANSACTION,false,current,0XX,Numbers and codes,0
+006,FIXED-LENGTH DATA ELEMENTS--ADDITIONAL MATERIAL CHARACTERISTICS--GENERAL INFORMATION,true,current,0XX,Numbers and codes,0
+007,PHYSICAL DESCRIPTION FIXED FIELD--GENERAL INFORMATION,true,current,0XX,Numbers and codes,0
+008,FIXED-LENGTH DATA ELEMENTS--GENERAL INFORMATION,false,current,0XX,Numbers and codes,0
+009,PHYSICAL DESCRIPTION FIXED-FIELD FOR ARCHIVAL COLLECTION,,obsolete,0XX,Numbers and codes,0
+010,LIBRARY OF CONGRESS CONTROL NUMBER,false,current,0XX,Numbers and codes,4
+011,LINKING LIBRARY OF CONGRESS CONTROL NUMBER,false,obsolete,0XX,Numbers and codes,1
+013,PATENT CONTROL INFORMATION,true,current,0XX,Numbers and codes,8
+015,NATIONAL BIBLIOGRAPHY NUMBER,true,current,0XX,Numbers and codes,6
+016,NATIONAL BIBLIOGRAPHIC AGENCY CONTROL NUMBER,true,current,0XX,Numbers and codes,4
+017,COPYRIGHT OR LEGAL DEPOSIT NUMBER,true,current,0XX,Numbers and codes,8
+018,COPYRIGHT ARTICLE-FEE CODE,false,current,0XX,Numbers and codes,3
+020,INTERNATIONAL STANDARD BOOK NUMBER,true,current,0XX,Numbers and codes,6
+022,INTERNATIONAL STANDARD SERIAL NUMBER,true,current,0XX,Numbers and codes,10
+023,CLUSTER ISSN,true,current,0XX,Numbers and codes,8
+024,OTHER STANDARD IDENTIFIER,true,current,0XX,Numbers and codes,8
+025,OVERSEAS ACQUISITION NUMBER,true,current,0XX,Numbers and codes,2
+026,FINGERPRINT IDENTIFIER,true,current,0XX,Numbers and codes,9
+027,STANDARD TECHNICAL REPORT NUMBER,true,current,0XX,Numbers and codes,5
+028,PUBLISHER NUMBER OR DISTRIBUTOR NUMBER,true,current,0XX,Numbers and codes,5
+030,CODEN DESIGNATION,true,current,0XX,Numbers and codes,4
+031,MUSICAL INCIPITS INFORMATION,true,current,0XX,Numbers and codes,20
+032,POSTAL REGISTRATION NUMBER,true,current,0XX,Numbers and codes,4
+033,DATE/TIME AND PLACE OF AN EVENT,true,current,0XX,Numbers and codes,10
+034,CODED CARTOGRAPHIC MATHEMATICAL DATA,true,current,0XX,Numbers and codes,25
+035,SYSTEM CONTROL NUMBER,true,current,0XX,Numbers and codes,4
+036,ORIGINAL STUDY NUMBER FOR COMPUTER DATA FILES,false,current,0XX,Numbers and codes,4
+037,SOURCE OF ACQUISITION,true,current,0XX,Numbers and codes,10
+038,RECORD CONTENT LICENSOR,false,current,0XX,Numbers and codes,3
+040,CATALOGING SOURCE,false,current,0XX,Numbers and codes,7
+041,LANGUAGE CODE,true,current,0XX,Numbers and codes,24
+042,AUTHENTICATION CODE,false,current,0XX,Numbers and codes,1
+043,GEOGRAPHIC AREA CODE,true,current,0XX,Numbers and codes,8
+044,COUNTRY OF PUBLISHING/PRODUCING ENTITY CODE,false,current,0XX,Numbers and codes,6
+045,TIME PERIOD OF CONTENT,false,current,0XX,Numbers and codes,5
+046,SPECIAL CODED DATES,true,current,0XX,Numbers and codes,18
+047,FORM OF MUSICAL COMPOSITION CODE,true,current,0XX,Numbers and codes,3
+048,NUMBER OF MUSICAL INSTRUMENTS OR VOICES CODE,true,current,0XX,Numbers and codes,4
+050,LIBRARY OF CONGRESS CALL NUMBER,true,current,0XX,Numbers and codes,8
+051,"LIBRARY OF CONGRESS COPY, ISSUE, OFFPRINT STATEMENT",true,current,0XX,Numbers and codes,4
+052,GEOGRAPHIC CLASSIFICATION,true,current,0XX,Numbers and codes,9
+055,CLASSIFICATION NUMBERS ASSIGNED IN CANADA,true,current,0XX,Numbers and codes,7
+060,NATIONAL LIBRARY OF MEDICINE CALL NUMBER,true,current,0XX,Numbers and codes,6
+061,NATIONAL LIBRARY OF MEDICINE COPY STATEMENT,true,current,0XX,Numbers and codes,4
+066,CHARACTER SETS PRESENT,false,current,0XX,Numbers and codes,3
+070,NATIONAL AGRICULTURAL LIBRARY CALL NUMBER,true,current,0XX,Numbers and codes,6
+071,NATIONAL AGRICULTURAL LIBRARY COPY STATEMENT,true,current,0XX,Numbers and codes,4
+072,SUBJECT CATEGORY CODE,true,current,0XX,Numbers and codes,5
+074,GPO ITEM NUMBER,true,current,0XX,Numbers and codes,3
+080,UNIVERSAL DECIMAL CLASSIFICATION NUMBER,true,current,0XX,Numbers and codes,8
+082,DEWEY DECIMAL CLASSIFICATION NUMBER,true,current,0XX,Numbers and codes,11
+083,ADDITIONAL DEWEY DECIMAL CLASSIFICATION NUMBER,true,current,0XX,Numbers and codes,12
+084,OTHER CLASSIFICATION NUMBER,true,current,0XX,Numbers and codes,9
+085,SYNTHESIZED CLASSIFICATION NUMBER COMPONENTS,true,current,0XX,Numbers and codes,16
+086,GOVERNMENT DOCUMENT CLASSIFICATION NUMBER,true,current,0XX,Numbers and codes,7
+088,REPORT NUMBER,true,current,0XX,Numbers and codes,4
+090,LOCAL CALL NUMBER,,obsolete,0XX,Numbers and codes,2
+090,SHELF LOCATION,,obsolete,0XX,Numbers and codes,1
+091,MICROFILM SHELF LOCATION,,obsolete,0XX,Numbers and codes,1
+100,MAIN ENTRY--PERSONAL NAME,false,current,1XX,Main entry,22
+110,MAIN ENTRY--CORPORATE NAME,false,current,1XX,Main entry,20
+111,MAIN ENTRY--MEETING NAME,false,current,1XX,Main entry,22
+130,MAIN ENTRY--UNIFORM TITLE,false,current,1XX,Main entry,20
+210,ABBREVIATED TITLE,true,current,2XX,"Titles, edition, imprint",6
+211,ACRONYM OR SHORTENED TITLE,true,obsolete,2XX,"Titles, edition, imprint",2
+212,VARIANT ACCESS TITLE,true,obsolete,2XX,"Titles, edition, imprint",2
+214,AUGMENTED TITLE,true,obsolete,2XX,"Titles, edition, imprint",2
+222,KEY TITLE,true,current,2XX,"Titles, edition, imprint",4
+240,UNIFORM TITLE,false,current,2XX,"Titles, edition, imprint",19
+241,ROMANIZED TITLE,false,obsolete,2XX,"Titles, edition, imprint",2
+242,TRANSLATION OF TITLE BY CATALOGING AGENCY,true,current,2XX,"Titles, edition, imprint",11
+243,COLLECTIVE UNIFORM TITLE,false,current,2XX,"Titles, edition, imprint",15
+245,TITLE STATEMENT,false,current,2XX,"Titles, edition, imprint",16
+246,VARYING FORM OF TITLE,true,current,2XX,"Titles, edition, imprint",14
+247,FORMER TITLE,true,current,2XX,"Titles, edition, imprint",13
+250,EDITION STATEMENT,true,current,2XX,"Titles, edition, imprint",6
+251,VERSION INFORMATION,true,current,2XX,"Titles, edition, imprint",7
+254,MUSICAL PRESENTATION STATEMENT,false,current,2XX,"Titles, edition, imprint",3
+255,CARTOGRAPHIC MATHEMATICAL DATA,true,current,2XX,"Titles, edition, imprint",10
+256,COMPUTER FILE CHARACTERISTICS,false,current,2XX,"Titles, edition, imprint",4
+257,COUNTRY OF PRODUCING ENTITY,true,current,2XX,"Titles, edition, imprint",6
+258,PHILATELIC ISSUE DATE,true,current,2XX,"Titles, edition, imprint",4
+260,"PUBLICATION, DISTRIBUTION, ETC. (IMPRINT)",true,current,2XX,"Titles, edition, imprint",10
+261,IMPRINT STATEMENT FOR FILMS (Pre-AACR 1 Revised),false,local,2XX,"Titles, edition, imprint",7
+262,IMPRINT STATEMENT FOR SOUND RECORDINGS (Pre-AACR 2),false,local,2XX,"Titles, edition, imprint",7
+263,PROJECTED PUBLICATION DATE,false,current,2XX,"Titles, edition, imprint",3
+264,"PRODUCTION, PUBLICATION, DISTRIBUTION, MANUFACTURE, AND COPYRIGHT NOTICE",true,current,2XX,"Titles, edition, imprint",7
+265,SOURCE FOR ACQUISITION/SUBSCRIPTION ADDRESS,false,obsolete,2XX,"Titles, edition, imprint",2
+270,ADDRESS,true,current,2XX,"Titles, edition, imprint",21
+300,PHYSICAL DESCRIPTION,true,current,3XX,Physical description,10
+301,PHYSICAL DESCRIPTION FOR FILMS (PRE-AACR 2),,obsolete,3XX,Physical description,6
+302,PAGE OR ITEM COUNT,,obsolete,3XX,Physical description,1
+303,UNIT COUNT,,obsolete,3XX,Physical description,1
+304,LINEAR FOOTAGE,,obsolete,3XX,Physical description,1
+305,PHYSICAL DESCRIPTION FOR SOUND RECORDINGS (Pre-AACR 2),,obsolete,3XX,Physical description,9
+306,PLAYING TIME,false,current,3XX,Physical description,3
+307,"HOURS, ETC.",true,current,3XX,Physical description,4
+308,PHYSICAL DESCRIPTION FOR FILMS (ARCHIVAL),,obsolete,3XX,Physical description,7
+310,CURRENT PUBLICATION FREQUENCY,true,current,3XX,Physical description,7
+315,FREQUENCY (NR),,obsolete,3XX,Physical description,3
+321,FORMER PUBLICATION FREQUENCY,true,current,3XX,Physical description,7
+334,MODE OF ISSUANCE,true,current,3XX,Physical description,7
+335,EXTENSION PLAN,true,current,3XX,Physical description,9
+336,CONTENT TYPE,true,current,3XX,Physical description,9
+337,MEDIA TYPE,true,current,3XX,Physical description,8
+338,CARRIER TYPE,true,current,3XX,Physical description,8
+340,PHYSICAL MEDIUM,true,current,3XX,Physical description,23
+341,ACCESSIBILITY CONTENT,true,current,3XX,Physical description,13
+342,GEOSPATIAL REFERENCE DATA,true,current,3XX,Physical description,26
+343,PLANAR COORDINATE DATA,true,current,3XX,Physical description,11
+344,SOUND CHARACTERISTICS,true,current,3XX,Physical description,16
+345,MOVING IMAGE CHARACTERISTICS,true,current,3XX,Physical description,10
+346,VIDEO CHARACTERISTICS,true,current,3XX,Physical description,8
+347,DIGITAL FILE CHARACTERISTICS,true,current,3XX,Physical description,12
+348,NOTATED MUSIC CHARACTERISTICS,true,current,3XX,Physical description,11
+350,PRICE (NR),,obsolete,3XX,Physical description,3
+351,ORGANIZATION AND ARRANGEMENT OF MATERIALS,true,current,3XX,Physical description,6
+352,DIGITAL GRAPHIC REPRESENTATION,true,current,3XX,Physical description,11
+353,SUPPLEMENTARY CONTENT CHARACTERISTICS,true,current,3XX,Physical description,8
+355,SECURITY CLASSIFICATION CONTROL,true,current,3XX,Physical description,11
+357,ORIGINATOR DISSEMINATION CONTROL,false,current,3XX,Physical description,6
+358,NOTATED MOVEMENT CHARACTERISTICS,true,current,3XX,Physical description,9
+359,RENTAL PRICE,,obsolete,3XX,Physical description,1
+361,STRUCTURED OWNERSHIP AND CUSTODIAL HISTORY,true,current,3XX,Physical description,17
+362,DATES OF PUBLICATION AND/OR SEQUENTIAL DESIGNATION,true,current,3XX,Physical description,4
+363,NORMALIZED DATE AND SEQUENTIAL DESIGNATION,true,current,3XX,Physical description,19
+365,TRADE PRICE,true,current,3XX,Physical description,15
+366,TRADE AVAILABILITY INFORMATION,true,current,3XX,Physical description,13
+370,ASSOCIATED PLACE,true,current,3XX,Physical description,16
+377,ASSOCIATED LANGUAGE,true,current,3XX,Physical description,9
+380,FORM OF WORK,true,current,3XX,Physical description,8
+381,OTHER DISTINGUISHING CHARACTERISTICS OF WORK OR EXPRESSION,true,current,3XX,Physical description,12
+382,MEDIUM OF PERFORMANCE,true,current,3XX,Physical description,17
+383,NUMERIC DESIGNATION OF MUSICAL WORK OR EXPRESSION,true,current,3XX,Physical description,10
+384,KEY,true,current,3XX,Physical description,7
+385,AUDIENCE CHARACTERISTICS,true,current,3XX,Physical description,11
+386,CREATOR/CONTRIBUTOR CHARACTERISTICS,true,current,3XX,Physical description,13
+387,REPRESENTATIVE EXPRESSION CHARACTERISTICS,true,current,3XX,Physical description,20
+388,TIME PERIOD OF CREATION,true,current,3XX,Physical description,8
+400,SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME,true,US local,4XX,Series statements,19
+410,SERIES STATEMENT/ADDED ENTRY--CORPORATE NAME,true,US local,4XX,Series statements,18
+411,SERIES STATEMENT/ADDED ENTRY--MEETING NAME,true,US local,4XX,Series statements,19
+440,SERIES STATEMENT/ADDED ENTRY--TITLE,true,obsolete,4XX,Series statements,9
+490,SERIES STATEMENT,true,current,4XX,Series statements,10
+500,GENERAL NOTE,true,current,5XX,Notes,9
+501,WITH NOTE,true,current,5XX,Notes,5
+502,DISSERTATION NOTE,true,current,5XX,Notes,9
+503,BIBLIOGRAPHIC HISTORY NOTE (R),,obsolete,5XX,Notes,2
+504,"BIBLIOGRAPHY, ETC. NOTE",true,current,5XX,Notes,4
+505,FORMATTED CONTENTS NOTE,true,current,5XX,Notes,8
+506,RESTRICTIONS ON ACCESS NOTE,true,current,5XX,Notes,16
+507,SCALE NOTE FOR VISUAL MATERIALS,false,current,5XX,Notes,4
+508,CREATION/PRODUCTION CREDITS NOTE,true,current,5XX,Notes,5
+510,CITATION/REFERENCES NOTE,true,current,5XX,Notes,9
+511,PARTICIPANT OR PERFORMER NOTE,true,current,5XX,Notes,4
+512,EARLIER OR LATER VOLUMES SEPARATELY CATALOGED NOTE,true,obsolete,5XX,Notes,2
+513,TYPE OF REPORT AND PERIOD COVERED NOTE,true,current,5XX,Notes,4
+514,DATA QUALITY NOTE,false,current,5XX,Notes,16
+515,NUMBERING PECULIARITIES NOTE,true,current,5XX,Notes,5
+516,TYPE OF COMPUTER FILE OR DATA NOTE,true,current,5XX,Notes,3
+517,CATEGORIES OF FILMS NOTE (ARCHIVAL),false,obsolete,5XX,Notes,3
+518,DATE/TIME AND PLACE OF AN EVENT NOTE,true,current,5XX,Notes,11
+520,"SUMMARY, ETC.",true,current,5XX,Notes,10
+521,TARGET AUDIENCE NOTE,true,current,5XX,Notes,5
+522,GEOGRAPHIC COVERAGE NOTE,true,current,5XX,Notes,3
+523,TIME PERIOD OF CONTENT NOTE (NR),,obsolete,5XX,Notes,3
+524,PREFERRED CITATION OF DESCRIBED MATERIALS NOTE,true,current,5XX,Notes,5
+525,SUPPLEMENT NOTE,true,current,5XX,Notes,4
+526,STUDY PROGRAM INFORMATION NOTE,true,current,5XX,Notes,10
+527,CENSORSHIP NOTE,true,obsolete,5XX,Notes,2
+530,ADDITIONAL PHYSICAL FORM AVAILABLE NOTE,true,current,5XX,Notes,9
+532,ACCESSIBILITY NOTE,true,current,5XX,Notes,4
+533,REPRODUCTION NOTE,true,current,5XX,Notes,14
+534,ORIGINAL VERSION NOTE,true,current,5XX,Notes,17
+535,LOCATION OF ORIGINALS/DUPLICATES NOTE,true,current,5XX,Notes,8
+536,FUNDING INFORMATION NOTE,true,current,5XX,Notes,10
+537,SOURCE OF DATA NOTE (NR),,obsolete,5XX,Notes,2
+538,SYSTEM DETAILS NOTE,true,current,5XX,Notes,7
+540,TERMS GOVERNING USE AND REPRODUCTION NOTE,true,current,5XX,Notes,15
+541,IMMEDIATE SOURCE OF ACQUISITION NOTE,true,current,5XX,Notes,13
+542,INFORMATION RELATING TO COPYRIGHT STATUS,true,current,5XX,Notes,23
+543,SOLICITATION INFORMATION NOTE,true,obsolete,5XX,Notes,2
+544,LOCATION OF OTHER ARCHIVAL MATERIALS NOTE,true,current,5XX,Notes,9
+545,BIOGRAPHICAL OR HISTORICAL DATA,true,current,5XX,Notes,5
+546,LANGUAGE NOTE,true,current,5XX,Notes,7
+547,FORMER TITLE COMPLEXITY NOTE,true,current,5XX,Notes,4
+550,ISSUING BODY NOTE,true,current,5XX,Notes,5
+552,ENTITY AND ATTRIBUTE INFORMATION NOTE,true,current,5XX,Notes,20
+555,CUMULATIVE INDEX/FINDING AIDS NOTE,true,current,5XX,Notes,9
+556,INFORMATION ABOUT DOCUMENTATION NOTE,true,current,5XX,Notes,4
+561,OWNERSHIP AND CUSTODIAL HISTORY,true,current,5XX,Notes,7
+562,COPY AND VERSION IDENTIFICATION NOTE,true,current,5XX,Notes,9
+563,BINDING INFORMATION,true,current,5XX,Notes,6
+565,CASE FILE CHARACTERISTICS NOTE,true,current,5XX,Notes,8
+567,METHODOLOGY NOTE,true,current,5XX,Notes,7
+570,EDITOR NOTE,true,obsolete,5XX,Notes,3
+580,LINKING ENTRY COMPLEXITY NOTE,true,current,5XX,Notes,5
+581,PUBLICATIONS ABOUT DESCRIBED MATERIALS NOTE,true,current,5XX,Notes,5
+582,RELATED COMPUTER FILES NOTE (R),,obsolete,5XX,Notes,2
+583,ACTION NOTE,true,current,5XX,Notes,22
+584,ACCUMULATION AND FREQUENCY OF USE NOTE,true,current,5XX,Notes,6
+585,EXHIBITIONS NOTE,true,current,5XX,Notes,5
+586,AWARDS NOTE,true,current,5XX,Notes,4
+588,SOURCE OF DESCRIPTION NOTE,true,current,5XX,Notes,4
+590,LOCAL NOTE,,obsolete,5XX,Notes,1
+590,RECEIPT DATE NOTE,,obsolete,5XX,Notes,4
+600,SUBJECT ADDED ENTRY--PERSONAL NAME,true,current,6XX,Subject access,32
+610,SUBJECT ADDED ENTRY--CORPORATE NAME,true,current,6XX,Subject access,30
+611,SUBJECT ADDED ENTRY--MEETING NAME,true,current,6XX,Subject access,29
+630,SUBJECT ADDED ENTRY--UNIFORM TITLE,true,current,6XX,Subject access,27
+647,SUBJECT ADDED ENTRY--NAMED EVENT,true,current,6XX,Subject access,16
+648,SUBJECT ADDED ENTRY--CHRONOLOGICAL TERM,true,current,6XX,Subject access,14
+650,SUBJECT ADDED ENTRY--TOPICAL TERM,true,current,6XX,Subject access,18
+651,SUBJECT ADDED ENTRY--GEOGRAPHIC NAME,true,current,6XX,Subject access,16
+652,SUBJECT ADDED ENTRY--REVERSED GEOGRAPHIC,,obsolete,6XX,Subject access,4
+653,INDEX TERM--UNCONTROLLED,true,current,6XX,Subject access,7
+654,SUBJECT ADDED ENTRY--FACETED TOPICAL TERMS,true,current,6XX,Subject access,14
+655,INDEX TERM--GENRE/FORM,true,current,6XX,Subject access,15
+656,INDEX TERM--OCCUPATION,true,current,6XX,Subject access,12
+657,INDEX TERM--FUNCTION,true,current,6XX,Subject access,11
+658,INDEX TERM--CURRICULUM OBJECTIVE,true,current,6XX,Subject access,9
+662,SUBJECT ADDED ENTRY--HIERARCHICAL PLACE NAME,true,current,6XX,Subject access,14
+688,SUBJECT ADDED ENTRY--TYPE OF ENTITY UNSPECIFIED,true,current,6XX,Subject access,10
+700,ADDED ENTRY--PERSONAL NAME,true,current,7XX,Added entries and linking entries,31
+705,ADDED ENTRY--PERSONAL NAME (PERFORMER),,obsolete,7XX,Added entries and linking entries,17
+710,ADDED ENTRY--CORPORATE NAME,true,current,7XX,Added entries and linking entries,29
+711,ADDED ENTRY--MEETING NAME,true,current,7XX,Added entries and linking entries,28
+715,ADDED ENTRY--CORPORATE NAME (PERFORMING GROUP),,obsolete,7XX,Added entries and linking entries,16
+720,ADDED ENTRY--UNCONTROLLED NAME,true,current,7XX,Added entries and linking entries,9
+730,ADDED ENTRY--UNIFORM TITLE,true,current,7XX,Added entries and linking entries,24
+740,ADDED ENTRY--UNCONTROLLED RELATED/ANALYTICAL TITLE,true,current,7XX,Added entries and linking entries,7
+751,ADDED ENTRY--GEOGRAPHIC NAME,true,current,7XX,Added entries and linking entries,11
+752,ADDED ENTRY--HIERARCHICAL PLACE NAME,true,current,7XX,Added entries and linking entries,14
+753,SYSTEM DETAILS ACCESS TO COMPUTER FILES,true,current,7XX,Added entries and linking entries,8
+754,ADDED ENTRY--TAXONOMIC IDENTIFICATION,true,current,7XX,Added entries and linking entries,10
+755,ADDED ENTRY--PHYSICAL CHARACTERISTICS,true,obsolete,7XX,Added entries and linking entries,8
+758,RESOURCE IDENTIFIER,true,current,7XX,Added entries and linking entries,10
+760,MAIN SERIES ENTRY,true,current,7XX,Added entries and linking entries,21
+762,SUBSERIES ENTRY,true,current,7XX,Added entries and linking entries,21
+765,ORIGINAL LANGUAGE ENTRY,true,current,7XX,Added entries and linking entries,25
+767,TRANSLATION ENTRY,true,current,7XX,Added entries and linking entries,25
+770,SUPPLEMENT/SPECIAL ISSUE ENTRY,true,current,7XX,Added entries and linking entries,25
+772,SUPPLEMENT PARENT ENTRY,true,current,7XX,Added entries and linking entries,25
+773,HOST ITEM ENTRY,true,current,7XX,Added entries and linking entries,27
+774,CONSTITUENT UNIT ENTRY,true,current,7XX,Added entries and linking entries,25
+775,OTHER EDITION ENTRY,true,current,7XX,Added entries and linking entries,27
+776,ADDITIONAL PHYSICAL FORM ENTRY,true,current,7XX,Added entries and linking entries,25
+777,ISSUED WITH ENTRY,true,current,7XX,Added entries and linking entries,25
+780,PRECEDING ENTRY,true,current,7XX,Added entries and linking entries,25
+785,SUCCEEDING ENTRY,true,current,7XX,Added entries and linking entries,25
+786,DATA SOURCE ENTRY,true,current,7XX,Added entries and linking entries,27
+787,OTHER RELATIONSHIP ENTRY,true,current,7XX,Added entries and linking entries,25
+788,PARALLEL DESCRIPTION IN ANOTHER LANGUAGE OF CATALOGING,true,current,7XX,Added entries and linking entries,15
+800,SERIES ADDED ENTRY--PERSONAL NAME,true,current,8XX,"Series added entries, holdings, locations",33
+810,SERIES ADDED ENTRY--CORPORATE NAME,true,current,8XX,"Series added entries, holdings, locations",31
+811,SERIES ADDED ENTRY--MEETING NAME,true,current,8XX,"Series added entries, holdings, locations",29
+830,SERIES ADDED ENTRY--UNIFORM TITLE,true,current,8XX,"Series added entries, holdings, locations",26
+840,SERIES ADDED ENTRY--TITLE,true,obsolete,8XX,"Series added entries, holdings, locations",3
+841,HOLDINGS CODED DATA VALUES,false,current,8XX,"Series added entries, holdings, locations",0
+842,TEXTUAL PHYSICAL FORM DESIGNATOR,false,current,8XX,"Series added entries, holdings, locations",0
+843,REPRODUCTION NOTE,true,current,8XX,"Series added entries, holdings, locations",0
+844,NAME OF UNIT,false,current,8XX,"Series added entries, holdings, locations",0
+845,TERMS GOVERNING USE AND REPRODUCTION NOTE,true,current,8XX,"Series added entries, holdings, locations",0
+850,HOLDING INSTITUTION,true,current,8XX,"Series added entries, holdings, locations",5
+851,LOCATION,true,obsolete,8XX,"Series added entries, holdings, locations",9
+852,LOCATION,true,current,8XX,"Series added entries, holdings, locations",25
+853,CAPTIONS AND PATTERN--BASIC BIBLIOGRAPHIC UNIT,true,current,8XX,"Series added entries, holdings, locations",0
+854,CAPTIONS AND PATTERN--SUPPLEMENTARY MATERIAL,true,current,8XX,"Series added entries, holdings, locations",0
+855,CAPTIONS AND PATTERN--INDEXES,true,current,8XX,"Series added entries, holdings, locations",0
+856,ELECTRONIC LOCATION AND ACCESS,true,current,8XX,"Series added entries, holdings, locations",37
+857,ELECTRONIC ARCHIVE LOCATION AND ACCESS,true,current,8XX,"Series added entries, holdings, locations",24
+863,ENUMERATION AND CHRONOLOGY--BASIC BIBLIOGRAPHIC UNIT,true,current,8XX,"Series added entries, holdings, locations",0
+864,ENUMERATION AND CHRONOLOGY--SUPPLEMENTARY MATERIAL,true,current,8XX,"Series added entries, holdings, locations",0
+865,ENUMERATION AND CHRONOLOGY--INDEXES,true,current,8XX,"Series added entries, holdings, locations",0
+866,TEXTUAL HOLDINGS--BASIC BIBLIOGRAPHIC UNIT,true,current,8XX,"Series added entries, holdings, locations",0
+867,TEXTUAL HOLDINGS--SUPPLEMENTARY MATERIAL,true,current,8XX,"Series added entries, holdings, locations",0
+868,TEXTUAL HOLDINGS--INDEXES,true,current,8XX,"Series added entries, holdings, locations",0
+870,VARIANT PERSONAL NAME,,obsolete,8XX,"Series added entries, holdings, locations",0
+871,VARIANT CORPORATE NAME,,obsolete,8XX,"Series added entries, holdings, locations",0
+872,VARIANT CONFERENCE OR MEETING NAME,,obsolete,8XX,"Series added entries, holdings, locations",0
+873,VARIANT UNIFORM TITLE HEADING,,obsolete,8XX,"Series added entries, holdings, locations",0
+876,ITEM INFORMATION--BASIC BIBLIOGRAPHIC UNIT,true,current,8XX,"Series added entries, holdings, locations",0
+877,ITEM INFORMATION--SUPPLEMENTARY MATERIAL,true,current,8XX,"Series added entries, holdings, locations",0
+878,ITEM INFORMATION--INDEXES,true,current,8XX,"Series added entries, holdings, locations",0
+880,ALTERNATE GRAPHIC REPRESENTATION,true,current,8XX,"Series added entries, holdings, locations",1
+881,MANIFESTATION STATEMENTS,true,current,8XX,"Series added entries, holdings, locations",17
+882,REPLACEMENT RECORD INFORMATION,false,current,8XX,"Series added entries, holdings, locations",5
+883,METADATA PROVENANCE,true,current,8XX,"Series added entries, holdings, locations",10
+884,DESCRIPTION CONVERSION INFORMATION,true,current,8XX,"Series added entries, holdings, locations",5
+885,MATCHING INFORMATION,true,current,8XX,"Series added entries, holdings, locations",11
+886,FOREIGN MARC INFORMATION FIELD,true,current,8XX,"Series added entries, holdings, locations",3
+887,NON-MARC INFORMATION FIELD,true,current,8XX,"Series added entries, holdings, locations",2

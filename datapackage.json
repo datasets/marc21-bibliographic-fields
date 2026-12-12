@@ -1,0 +1,272 @@
+{
+  "name": "marc21-bibliographic-fields",
+  "title": "MARC 21 Bibliographic Fields",
+  "description": "Every field, subfield and indicator in MARC 21, the record format behind most library catalogues, from the Library of Congress field list (through Update 43, November 2026): 248 fields in use, 41 obsolete, 2,833 subfield definitions.",
+  "status": "enriched",
+  "version": "43.0.0",
+  "keywords": [
+    "MARC 21",
+    "MARC fields",
+    "MARC tags list",
+    "MARC subfield codes",
+    "MARC indicators",
+    "library catalogue record format",
+    "bibliographic metadata standard",
+    "Library of Congress MARC",
+    "MARC 245 title statement",
+    "cataloguing"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Published by the Library of Congress (Network Development and MARC Standards Office) with no copyright notice; a work of the US federal government (17 U.S.C. 105)",
+      "path": "https://www.loc.gov/marc/bibliographic/ecbdlist.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Library of Congress, MARC 21 Format for Bibliographic Data: Field List (1999 edition, Update No. 1 through Update No. 43, November 2026)",
+      "path": "https://www.loc.gov/marc/bibliographic/ecbdlist.html"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "blocks",
+      "path": "data/blocks.csv",
+      "title": "Current and obsolete fields in each block of tags",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "block"
+        ],
+        "fields": [
+          {
+            "name": "block",
+            "type": "string",
+            "description": "Block of tags, e.g. 2XX."
+          },
+          {
+            "name": "block_label",
+            "type": "string",
+            "description": "Block and what it holds."
+          },
+          {
+            "name": "current_fields",
+            "type": "integer",
+            "description": "Fields in current use."
+          },
+          {
+            "name": "obsolete_fields",
+            "type": "integer",
+            "description": "Obsolete fields."
+          }
+        ]
+      }
+    },
+    {
+      "name": "fields",
+      "path": "data/fields.csv",
+      "title": "MARC 21 bibliographic fields (tags)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "tag",
+          "name"
+        ],
+        "fields": [
+          {
+            "name": "tag",
+            "type": "string",
+            "description": "Three-digit field tag, e.g. 245. Two obsolete tags (090, 590) had two different definitions and appear twice."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Field name as the Library of Congress gives it."
+          },
+          {
+            "name": "repeatable",
+            "type": "boolean",
+            "description": "true if the field may appear more than once in a record (R), false if not (NR); blank where the list gives neither (mostly obsolete fields)."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "current, obsolete, local (defined for local use) or US local.",
+            "constraints": {
+              "enum": [
+                "current",
+                "obsolete",
+                "local",
+                "US local"
+              ]
+            }
+          },
+          {
+            "name": "block",
+            "type": "string",
+            "description": "Block of tags, e.g. 2XX."
+          },
+          {
+            "name": "block_name",
+            "type": "string",
+            "description": "What the block holds, e.g. Titles, edition, imprint."
+          },
+          {
+            "name": "subfields",
+            "type": "integer",
+            "description": "Subfield definitions listed for the field, including obsolete ones."
+          }
+        ]
+      }
+    },
+    {
+      "name": "subfields",
+      "path": "data/subfields.csv",
+      "title": "Subfield codes of each field",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "tag",
+          "field_name",
+          "sequence"
+        ],
+        "fields": [
+          {
+            "name": "tag",
+            "type": "string",
+            "description": "Field tag."
+          },
+          {
+            "name": "field_name",
+            "type": "string",
+            "description": "Field name (to tell apart the two definitions of 090 and 590)."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Subfield code, the character after $ (a-z, 0-9)."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Subfield name."
+          },
+          {
+            "name": "repeatable",
+            "type": "boolean",
+            "description": "true if repeatable (R), false if not (NR); blank where not given."
+          },
+          {
+            "name": "obsolete",
+            "type": "boolean",
+            "description": "true if the subfield is obsolete."
+          },
+          {
+            "name": "sequence",
+            "type": "integer",
+            "description": "Order in the field's list. A few codes appear twice in a field, once obsolete and once redefined."
+          }
+        ]
+      }
+    },
+    {
+      "name": "indicators",
+      "path": "data/indicators.csv",
+      "title": "Indicator values of each field",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "tag",
+          "field_name",
+          "sequence"
+        ],
+        "fields": [
+          {
+            "name": "tag",
+            "type": "string",
+            "description": "Field tag."
+          },
+          {
+            "name": "field_name",
+            "type": "string",
+            "description": "Field name."
+          },
+          {
+            "name": "position",
+            "type": "string",
+            "description": "first or second indicator.",
+            "constraints": {
+              "enum": [
+                "first",
+                "second"
+              ]
+            }
+          },
+          {
+            "name": "indicator_meaning",
+            "type": "string",
+            "description": "What the indicator records, e.g. Nonfiling characters."
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "description": "Indicator value: a digit, a letter, # for blank, or a range such as 0-9."
+          },
+          {
+            "name": "value_meaning",
+            "type": "string",
+            "description": "Meaning of the value."
+          },
+          {
+            "name": "obsolete",
+            "type": "boolean",
+            "description": "true if the value is obsolete."
+          },
+          {
+            "name": "sequence",
+            "type": "integer",
+            "description": "Order in the field's indicator list."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "fields-by-block",
+      "title": "Codes and notes make up two in five MARC fields in use",
+      "description": "Current MARC 21 bibliographic fields in each block of tags. Numbers and codes (0XX) have 56 and notes (5XX) 51 of the 248.",
+      "resourceName": "blocks",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 250,
+        "x": {
+          "grid": true,
+          "label": "Current fields"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "current_fields",
+            "y": "block_label",
+            "fill": "#111827",
+            "sort": "current_fields"
+          }
+        ]
+      }
+    }
+  ]
+}

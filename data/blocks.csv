@@ -1,0 +1,10 @@
+block,block_label,current_fields,obsolete_fields
+0XX,0XX Numbers and codes,56,5
+1XX,1XX Main entry,4,0
+2XX,"2XX Titles, edition, imprint",19,5
+3XX,3XX Physical description,41,9
+4XX,4XX Series statements,1,1
+5XX,5XX Notes,51,11
+6XX,6XX Subject access,16,1
+7XX,7XX Added entries and linking entries,27,3
+8XX,"8XX Series added entries, holdings, locations",33,6
