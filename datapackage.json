@@ -249,7 +249,7 @@
       "specType": "plot",
       "spec": {
         "height": 360,
-        "marginLeft": 250,
+        "marginLeft": 300,
         "x": {
           "grid": true,
           "label": "Current fields"
